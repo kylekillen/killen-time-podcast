@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:48:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:41:07 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-01</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-01-01/killen-time-2026-07-01.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-01-01/killen-time-2026-07-01.mp3" length="50807654" type="audio/mpeg"/>
-      <pubDate>Wed, 01 Jul 2026 10:22:40 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-01-01/artwork-2026-07-01.jpg"/>
-      <itunes:duration>51:31</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-07-02</title>
       <description>Today's Killen Time Update.</description>
@@ -1021,6 +1011,29 @@
       <pubDate>Sat, 28 Nov 2026 11:47:36 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-28-01/artwork-2026-11-28.jpg"/>
       <itunes:duration>44:24</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-11-29</title>
+      <description>In this episode:
+- Why the Road to Rosie Starts With a Vacuum | Matic: New https://open.spotify.com/episode/77zzuItwoqNbLHW22NqAeS
+- The Daily: ‘Modern Love’: Isabel Allende and Her Mother Told Each Other (Almost) Everything https://open.spotify.com/episode/7w6ig8LpFL7y0w55PmUlAG
+- LessWrong (Curated &amp; Popular): [Linkpost] "Spitting in the Face of Glaude" by TracingWoodgrains https://open.spotify.com/episode/039fjDcFIPD7BTwvCvBdES
+- Moonshots with Peter Diamandis: Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317 https://open.spotify.com/episode/6ziUGHRmYKCYDPVyi5rV9j
+- Pod Save America: How Democracy Can Save Itself from Runaway AI https://open.spotify.com/episode/4nvtJiH800dCYUEXfltSQb
+- Modern Wisdom: Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage - Rabbit Hole #7 - #1182 https://open.spotify.com/episode/6vJGc1TBmZnwnK6QZ5tgum
+- Dwarkesh Podcast: AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil https://open.spotify.com/episode/2izp0i7bqs2Oeelu6UROUR
+- The AI Daily Brief: Artificial Intelligence News and Analysis: AI is Too Big to Fail https://open.spotify.com/episode/4w2w9z633n71NBlIuK9v0r
+- LessWrong posts by zvi: “Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb” by Zvi https://open.spotify.com/episode/6B19cFfNWRMop1TLnl2Qn8
+- Hard Fork: How A.I. Is Transforming Mathematics https://open.spotify.com/episode/0HdmjguYpET622MFwddObF
+- Freakonomics Radio: 697. Whose Game Are You Playing? https://open.spotify.com/episode/2uyCPrWcBiYFh4uClExYDY
+- The Big Picture: The Future of Hollywood Movie Draft https://open.spotify.com/episode/7hxW8hXnvdnzSGko6iF0c6
+- The Intelligence from The Economist: Social-insecurity numbers: the money behind the manosphere https://open.spotify.com/episode/5gkkH1P7A7iJ6BNEt0I5X0</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-29-01/killen-time-2026-11-29.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-29-01/killen-time-2026-11-29.mp3" length="43560425" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 12:40:21 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-29-01/artwork-2026-11-29.jpg"/>
+      <itunes:duration>44:32</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
