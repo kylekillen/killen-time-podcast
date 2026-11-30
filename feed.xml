@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:41:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:48:14 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-02</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-02-01/killen-time-2026-07-02.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-02-01/killen-time-2026-07-02.mp3" length="59543860" type="audio/mpeg"/>
-      <pubDate>Thu, 02 Jul 2026 12:43:54 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-02-01/artwork-2026-07-02.jpg"/>
-      <itunes:duration>1:00:37</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-07-03</title>
       <description>Today's Killen Time Update.</description>
@@ -1034,6 +1024,38 @@
       <pubDate>Sun, 29 Nov 2026 12:40:21 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-29-01/artwork-2026-11-29.jpg"/>
       <itunes:duration>44:32</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-11-30</title>
+      <description>In this episode:
+- Big Changes Coming For Wizards? Reevaluating Best &amp; Worst Contracts From NBA Offseason: New https://open.spotify.com/episode/4gW5K5DcqVNv7X5DhT5Mtq
+- The Athletic NBA Daily: The Celtics are in More Trouble Than You Think https://open.spotify.com/episode/75CE05LBMbk4atEP8NksMd
+- The a16z Show: What Actually Makes a Startup Defensible? | Andrey Fradkin https://open.spotify.com/episode/7wo5tnS4UZTyWUz0BIIFdx
+- The Intelligence from The Economist: Reign in Spain: the right wins victory https://open.spotify.com/episode/16s3tG7VHCyHb2HUxwDQz9
+- The Daily: Why A.I. Is Pitting Schools Against Google https://open.spotify.com/episode/6Pq4oBib4i1GSQMS8U2EPI
+- The Ringer Fantasy Football Show: Week 12 Recap: The Darnold Dilemma, Rodgers-McCarthy Pt. II, Cowboys Catastrophe, Ref Catch Conundrum, Gibbs Explodes, and Brady’s Endless Moan https://open.spotify.com/episode/56HCp0lBl1VYg2My3jQRgx
+- Conversations with Coleman: How Wikipedia Got ‘Radicalized,’ According to Its Co-Founder https://open.spotify.com/episode/43rH6Se5jAgHXrRBWSD7dI
+- Huberman Lab: Male and Female Differences in Memory | Dr. Larry Cahill https://open.spotify.com/episode/0FC7LwV1c7waQ7ixJGvnLR
+- Odd Lots: Louis-Vincent Gave on the New State of US-China Relations https://open.spotify.com/episode/2EHNYPLdBRMPtqWIaBpZTY
+- The Zach Lowe Show: Spurs Back on Top, Hawks on the Rise, Celtics Stumble, and More! https://open.spotify.com/episode/0cvrzrsZ9jtJ844vsjzQOm
+- The Bill Simmons Podcast: The Juggernaut Niners, the Rodgers Debacle, Houston’s Reprieve, NFL Fatigue and Earthquake Saturday With Cousin Sal https://open.spotify.com/episode/10oy6iTUhc2PouKS16l8n1
+- LessWrong (Curated &amp; Popular): "Comments on Anthropic’s Strategy" by CA23 https://open.spotify.com/episode/0vKiLCjpb6gk7ZHftSTiOo
+- Modern Wisdom: Self-Doubt, Irish Shame &amp; The Need to Be Liked - Mike Rice - #1183 https://open.spotify.com/episode/7hqwBljgnnsCaGdNU4ceYa
+- The Peter Attia Drive: #417 ‒ AI in healthcare: why adoption remains difficult, the potential to transform patient care and drug discovery, and the challenges of turning innovation into better outcomes | Ronald Razmi, M.D. https://open.spotify.com/episode/1l3gp0cza5NnO6XNdSmGGA
+- LessWrong (Curated &amp; Popular): "It’s a Belief Cascade" by lottaFLOPS https://open.spotify.com/episode/4qrb6WQOgTlwdDABhhcSd5
+- The Prestige TV Podcast: ‘The Gilded Age’ Season 4, Episode 5: Foie Gras Faux Pas https://open.spotify.com/episode/6zhikngMcI1zI5NRcc028V
+- The Race F1 Podcast: Qatar GP: Would Antonelli really have gifted Russell victory? https://open.spotify.com/episode/38YtfdiFYaF0Halge4QgRa
+- The Ringer F1 Show: Reviewing the 2026 Qatar Grand Prix https://open.spotify.com/episode/1q99ellgjqHu6c21VfDQH9
+- LessWrong (Curated &amp; Popular): "Dunks" by Dean Valentine https://open.spotify.com/episode/3ApAEDwewN8uoQZI5VABwQ
+- LessWrong posts by zvi: “Monthly Roundup #48: November 2026” by Zvi https://open.spotify.com/episode/5JF625izHTxON3xSKaP7uJ
+- LessWrong (Curated &amp; Popular): [Linkpost] "[Vitalik Buterin x-post] Contra Scott on SURA" by Sodium https://open.spotify.com/episode/3yjKYD9ulcb1YHCik5Xa3U
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The Personal Software People Are Actually Building With AI https://open.spotify.com/episode/5BUGaACX2BoML7ksodMstX</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-30-01/killen-time-2026-11-30.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-30-01/killen-time-2026-11-30.mp3" length="59006368" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 12:47:23 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-30-01/artwork-2026-11-30.jpg"/>
+      <itunes:duration>1:00:46</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
