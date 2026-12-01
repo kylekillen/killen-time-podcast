@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:48:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:46:23 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-03</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-03-01/killen-time-2026-07-03.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-03-01/killen-time-2026-07-03.mp3" length="74920430" type="audio/mpeg"/>
-      <pubDate>Fri, 03 Jul 2026 10:57:20 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-03-01/artwork-2026-07-03.jpg"/>
-      <itunes:duration>1:16:45</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-07-04</title>
       <description>Today's Killen Time Update.</description>
@@ -1056,6 +1046,32 @@
       <pubDate>Mon, 30 Nov 2026 12:47:23 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-11-30-01/artwork-2026-11-30.jpg"/>
       <itunes:duration>1:00:46</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-01</title>
+      <description>In this episode:
+- What Happens When Making the Game Becomes the Game? | Spawn: New https://open.spotify.com/episode/46NuGEbDhl3Ln6EfR7QIhU
+- Plain English with Derek Thompson: Why Gen Z Hates the Economy https://open.spotify.com/episode/5Al2zERbrFZMB3nIEee1EP
+- The Big Picture: ‘Star Wars’ Is Back! Hooray? Plus: ‘La Bola Negra’ Is Stunning. Is It Best Picture–Worthy? https://open.spotify.com/episode/5NL5jdKhEF9dD7l9j6djWy
+- The Athletic NBA Daily: Alperen Sengun Makes Kevin Durant’s Job Easier https://open.spotify.com/episode/5z07wD0JsIkf2EeBG26KkD
+- Pod Save America: Is 2028 Vance’s Primary to Lose? https://open.spotify.com/episode/4Vov76Zs8hErXLIWS0Yd1b
+- The Daily: Abdul El-Sayed on Shaking Up Washington, and His Own Party https://open.spotify.com/episode/7ctW30Ak89uwnnDE2xsZKB
+- The Intelligence from The Economist: Jensen hedges? Time to face Congress https://open.spotify.com/episode/3LHJFAceJEhEVjEW0tniHI
+- Scaling Laws: Covering AI: How Journalists Contribute to Accountability with Rocket Drew and Jared Perlo https://open.spotify.com/episode/3jWpCg2cbhanZCFyIcYmIj
+- The Ezra Klein Show: My Favorite Novel About A.I. Isn’t Really About A.I. https://open.spotify.com/episode/67Ah0tqbIAM6pqpk3xAkva
+- The Ringer Fantasy Football Show: Week 13 Waivers: Must-Add Players and Playoff Stashes https://open.spotify.com/episode/6FTf6d0WQYMbRwvszf3hbf
+- The Race F1 Podcast: Would Ferrari waste a title-worthy car? https://open.spotify.com/episode/1JBWrPA2GHT01p7ygm5eMc
+- The Town with Matthew Belloni: Mike &amp; Pam to Netflix, ‘Cliff Booth,’ and the Evolving Netflix Theater Strategy https://open.spotify.com/episode/6LN9nOCTBklfbxXnc0qeaV
+- The Big Wos Show: Spurs-Lakers: Conference Finals Preview? | OKC In Freefall https://open.spotify.com/episode/6zcRSUVxFVkSYHZWx3JHem
+- The Kevin O'Connor Show: NBA Power Rankings 2.0: How everyone stacks up so far https://open.spotify.com/episode/4dVnceUhNIOqseYYl0XPnb
+- 80,000 Hours Podcast: One day someone will ask what you did in 2027. | Luisa Rodriguez https://open.spotify.com/episode/5IMvK3k0JVBpTmI0WnuTVd
+- LessWrong posts by zvi: “OpenAI Shares Perplexity As Measure of Intelligence” by Zvi https://open.spotify.com/episode/4kAyFlZa325WK8wyAXGG08</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-01-01/killen-time-2026-12-01.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-01-01/killen-time-2026-12-01.mp3" length="43779677" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 12:45:31 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-01-01/artwork-2026-12-01.jpg"/>
+      <itunes:duration>44:56</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
