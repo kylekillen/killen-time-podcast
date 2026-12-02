@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:46:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:41:07 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-04</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-04-01/killen-time-2026-07-04.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-04-01/killen-time-2026-07-04.mp3" length="69638324" type="audio/mpeg"/>
-      <pubDate>Sat, 04 Jul 2026 11:12:35 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-04-01/artwork-2026-07-04.jpg"/>
-      <itunes:duration>1:11:20</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-07-24</title>
       <description>Today's Killen Time Update.</description>
@@ -1072,6 +1062,27 @@
       <pubDate>Tue, 01 Dec 2026 12:45:31 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-01-01/artwork-2026-12-01.jpg"/>
       <itunes:duration>44:56</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-02</title>
+      <description>In this episode:
+- Will 2030 engines actually fix F1's biggest issues?: New https://open.spotify.com/episode/4YpxIqmy4VEoWecj5KLoeP
+- The Intelligence from The Economist: Prophet and loss: remembering Warren Buffett https://open.spotify.com/episode/3xaxDPT10xEsMMAbfDJyYC
+- The Athletic NBA Daily: Will Tyrese Haliburton Turn Indiana's Season Around? https://open.spotify.com/episode/5S3gppr7lZRskIdtduA43I
+- 60 Songs That Explain the '90s: The Lonely Island — “Dick In A Box” https://open.spotify.com/episode/6Q0ZzFajgcydFaWUzAzd6C
+- The Daily: Life Inside Russia and Ukraine’s ‘Kill Zone’ https://open.spotify.com/episode/2N9jKVU8SbErftt5xyOVxE
+- Brian Windhorst &amp; The Hoop Collective: The Rockets Have Our Full Attention + Lakers Offensive Slump A Concern? https://open.spotify.com/episode/34DJWP4dzMuTNLO0sD7n8N
+- The Ringer Fantasy Football Show: Power Ranking the Messiest Sports Breakups of the 2000s, ‘MNF’ Fantasy Explosions, Ringer Fantasy Last-Place Showdown, and Stupid Court https://open.spotify.com/episode/6zQXFLxRdJVGfBItS2Gpry
+- The Ringer NBA Show: Thanksgiving Leftovers: Knicks Decline White House Invite, Draymond Green vs. Eddie Johnson, and Who Won the Rookie Draft? | Real Ones https://open.spotify.com/episode/3QH6AHzaF94SOyboY5IjEF
+- The AI Daily Brief: Artificial Intelligence News and Analysis: OpenAI Says the Future Must Stay in Human Hands https://open.spotify.com/episode/4nhiXLbwhuXDMAgrYvddWe
+- Yahoo Sports NBA: Blazers keep rolling, what’s up with the Celtics? + Indiana Fever offseason outlook | The Dunker Spot https://open.spotify.com/episode/5B2iuVyNoiccCqYMnOnFDh
+- LessWrong posts by zvi: “Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook” by Zvi https://open.spotify.com/episode/5cDux1hyatzgaAjwFldDai</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-02-01/killen-time-2026-12-02.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-02-01/killen-time-2026-12-02.mp3" length="29785234" type="audio/mpeg"/>
+      <pubDate>Wed, 02 Dec 2026 12:40:16 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-02-01/artwork-2026-12-02.jpg"/>
+      <itunes:duration>30:17</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
