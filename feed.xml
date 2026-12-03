@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:41:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:13:42 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-24</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-24-01/killen-time-2026-07-24.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-24-01/killen-time-2026-07-24.mp3" length="74600486" type="audio/mpeg"/>
-      <pubDate>Fri, 24 Jul 2026 11:24:59 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-24-01/artwork-2026-07-24.jpg"/>
-      <itunes:duration>1:16:17</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-07-25</title>
       <description>Today's Killen Time Update.</description>
@@ -1083,6 +1073,31 @@
       <pubDate>Wed, 02 Dec 2026 12:40:16 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-02-01/artwork-2026-12-02.jpg"/>
       <itunes:duration>30:17</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-03</title>
+      <description>In this episode:
+- Manifold: Machine God at Oxford, featuring Dominic Cummings – #126 https://open.spotify.com/episode/6dxAPmjLhTCQu1jNYTgHZd
+- Complex Systems with Patrick McKenzie (patio11): Designing cities around fire trucks, with Jason Cox https://open.spotify.com/episode/0wZpgw6tVECI6lGcQ4NqfQ
+- Huberman Lab: Essentials: How to Build Physical Fitness &amp; Endurance | Dr. Andy Galpin https://open.spotify.com/episode/5yGbbE0ISfTXNEJqwbLB9j
+- Odd Lots: Ezra Klein on Bottlenecks and the AI Boom https://open.spotify.com/episode/7cO3dvrPAO3TftzoiOMZPu
+- Modern Wisdom: The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184 https://open.spotify.com/episode/61d5P8XPz99VqUen7jirxO
+- LessWrong (Curated &amp; Popular): "Cold Takes" by Dean Valentine https://open.spotify.com/episode/4rsUKSLggMHLv0FGmdYVPM
+- LessWrong (Curated &amp; Popular): "Forecasting alpha is running out." by Cleo Nardo https://open.spotify.com/episode/4ASwewEc3w8Oz8UH5K1uBP
+- Philosophize This!: Episode #254 ... The Philosophy of Alan Watts - What is reality? https://open.spotify.com/episode/4wzeNw6qMyKLesUoMXpTMG
+- LessWrong posts by zvi: “On Dario’s Second Pacing the Frontier Essay” by Zvi https://open.spotify.com/episode/48LPCcgwl70sE0DcTZHCc9
+- The Ringer F1 Show: Previewing the 2026 Abu Dhabi Grand Prix https://open.spotify.com/episode/2JX9cbDjodJEv3dfpYpMpd
+- The AI Daily Brief: Artificial Intelligence News and Analysis: Bezos Is Back With America’s Best Open AI Model https://open.spotify.com/episode/1BejqoC7L2ebcYeqHOGpf3
+- The Athletic NBA Daily: Championship Mountain + Darryn Peterson's Start | Slam N Jam LIVE https://open.spotify.com/episode/2sDla2GvLkFEXUbFftLnr3
+- Dwarkesh Podcast: Anthropic &amp; OpenAI should release their secret internal models https://open.spotify.com/episode/1EEZygYcP3yIn4q93DtTaG
+- Moonshots with Peter Diamandis: Can AI Hack Everything? Inside Cybersecurity’s COVID Moment | EP #318 https://open.spotify.com/episode/2xCGkxEa4jDXLvbCxD9INZ
+- The a16z Show: Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier https://open.spotify.com/episode/72UTevyyatBL0bQhTltZfi</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-03-01/killen-time-2026-12-03.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-03-01/killen-time-2026-12-03.mp3" length="40652798" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 14:12:51 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-03-01/artwork-2026-12-03.jpg"/>
+      <itunes:duration>41:19</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
