@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:13:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:43:50 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-25</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-25-01/killen-time-2026-07-25.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-25-01/killen-time-2026-07-25.mp3" length="78605554" type="audio/mpeg"/>
-      <pubDate>Sat, 25 Jul 2026 11:06:29 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-25-01/artwork-2026-07-25.jpg"/>
-      <itunes:duration>1:20:28</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-07-31</title>
       <description>Today's Killen Time Update.</description>
@@ -1098,6 +1088,23 @@
       <pubDate>Thu, 03 Dec 2026 14:12:51 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-03-01/artwork-2026-12-03.jpg"/>
       <itunes:duration>41:19</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-04</title>
+      <description>In this episode:
+- Sharp Tech with Ben Thompson: The Future of Shopping, The Folly of Imitating Amazon, Q&amp;A on Cryptography Concerns, Anthropic, Advertising https://open.spotify.com/episode/3K6awBHdZhNlu8Sxp1BYb3
+- The Bill Simmons Podcast: Part 2: A Rams Funeral, Why Rodgers Lost, the Dumbass Kings, the Mailbag, Plus Week 13 Picks With Tom Pelissero and Joe House https://open.spotify.com/episode/4e5M8uwjFbuXbxSccmUqem
+- Clearer Thinking with Spencer Greenberg: How can leaders make better decisions? (with Caroline Webb) https://open.spotify.com/episode/5Iuek89wFmDh8KGbGE1KV5
+- The Ringer NBA Show: The Suns and Pels Swap Problems. Plus, Doug Christie’s Out and an NBA Cup Survivor Pool | Group Chat https://open.spotify.com/episode/3DRl6pL0AOSujGWrQL6y7x
+- The Bill Simmons Podcast: Part 1: El Cheapo Vs. Portland, Wemby Vs. Everybody, the Lefty QB Crisis, and Buy or Sell 2027 LIVE from Portland With Klosterman, CR, Van, and Verrier https://open.spotify.com/episode/0j9FjqB96LCqhTFc5YCOtI
+- The AI Daily Brief: Artificial Intelligence News and Analysis: Why OpenAI and Anthropic Must Release Their Secret Models https://open.spotify.com/episode/4wPEmfDpNPO702a9nnDbTI
+- The Kevin O'Connor Show: Jokic’s future in Denver, Pelicans-Suns trade &amp; NBA Cup preview with AM Hoops aka Casey Keirnan https://open.spotify.com/episode/218nuze6171EqWUgDAxaFe</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-04-01/killen-time-2026-12-04.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-04-01/killen-time-2026-12-04.mp3" length="25725017" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 12:43:00 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-04-01/artwork-2026-12-04.jpg"/>
+      <itunes:duration>25:48</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
