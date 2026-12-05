@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:43:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:37:35 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-07-31</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-31-01/killen-time-2026-07-31.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-31-01/killen-time-2026-07-31.mp3" length="79410952" type="audio/mpeg"/>
-      <pubDate>Fri, 31 Jul 2026 11:49:32 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-07-31-01/artwork-2026-07-31.jpg"/>
-      <itunes:duration>1:21:22</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-01</title>
       <description>Today's Killen Time Update.</description>
@@ -1105,6 +1095,21 @@
       <pubDate>Fri, 04 Dec 2026 12:43:00 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-04-01/artwork-2026-12-04.jpg"/>
       <itunes:duration>25:48</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-05</title>
+      <description>In this episode:
+- The Big Picture: The Brutal Best Actor Race and the Brilliance of ‘Behemoth!’ with Tony Gilroy! Plus: ‘Elsinore’ and Remembering Michael Caine. https://open.spotify.com/episode/146rekfuU9Ww1bWSKCtOFE
+- Pod Save America: Two Huangs Don’t Make a Right https://open.spotify.com/episode/0VCAioTLoaGA9cvNHJ41OA
+- The Daily: The Public Interrogation of Jensen Huang https://open.spotify.com/episode/1aqhW09Tk1AQmtQWIX9Ccn
+- 80,000 Hours Podcast: California has a solid plan to stop rogue AI. It needs people to fight for it. | Rob Wiblin https://open.spotify.com/episode/2yotMt34MAwPAT3GXtE42b
+- The a16z Show: The Missile Gap: Building the Arsenal for Modern Warfare https://open.spotify.com/episode/1hqSJh4pq8e1aJQTCPqXfX</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-05-01/killen-time-2026-12-05.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-05-01/killen-time-2026-12-05.mp3" length="19331317" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 12:36:52 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-05-01/artwork-2026-12-05.jpg"/>
+      <itunes:duration>19:08</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
