@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:37:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:56:49 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-01</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-01-01/killen-time-2026-08-01.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-01-01/killen-time-2026-08-01.mp3" length="70237209" type="audio/mpeg"/>
-      <pubDate>Sat, 01 Aug 2026 11:01:08 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-01-01/artwork-2026-08-01.jpg"/>
-      <itunes:duration>1:11:41</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-02</title>
       <description>Today's Killen Time Update.</description>
@@ -1110,6 +1100,24 @@
       <pubDate>Sat, 05 Dec 2026 12:36:52 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-05-01/artwork-2026-12-05.jpg"/>
       <itunes:duration>19:08</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-06</title>
+      <description>In this episode:
+- "The Cognitive Revolution": Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space https://open.spotify.com/episode/5aIRFOyj0HyjFBtAoS2yp1
+- Sam Altman: “We’re on the Eve of the Singularity”: Earlier https://open.spotify.com/episode/4oukrMGmmF3mSEJEPQeszb
+- The Daily: The End of the Cybertruck, a Culture War on Wheels https://open.spotify.com/episode/6bcgRbYzWfagYJpnes9far
+- Pod Save America: How Democrats Can Meet The Moment https://open.spotify.com/episode/5nlGCBbdUD8Q2XYfeHeYs5
+- Moonshots with Peter Diamandis: AI vs. Encryption: Are We Entering the Post-Encryption Era? w/ Dave Friedberg | EP #319 https://open.spotify.com/episode/4JUOgAamLUsWoleg2eEo46
+- The Town with Matthew Belloni: The Fincher Debate and How Much AI Is Already Being Used in Hollywood https://open.spotify.com/episode/3HUMmAubbW9u09j1l6wr57
+- Yahoo Sports NBA: Examining a weird Mavericks season, early MVP check-in + Dallas Wings offseason outlook | The Dunker Spot https://open.spotify.com/episode/1biugjnjRH0SpWGBILXCVG
+- The Every Podcast: Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried https://open.spotify.com/episode/51JMdrNZJP3zk4otXy4CGv</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-06-01/killen-time-2026-12-06.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-06-01/killen-time-2026-12-06.mp3" length="32849331" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 16:56:04 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-06-01/artwork-2026-12-06.jpg"/>
+      <itunes:duration>32:56</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
