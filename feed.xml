@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:56:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:42:46 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-02</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-02-01/killen-time-2026-08-02.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-02-01/killen-time-2026-08-02.mp3" length="77073324" type="audio/mpeg"/>
-      <pubDate>Sun, 02 Aug 2026 11:14:00 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-02-01/artwork-2026-08-02.jpg"/>
-      <itunes:duration>1:18:50</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-03</title>
       <description>Today's Killen Time Update.</description>
@@ -1118,6 +1108,23 @@
       <pubDate>Sun, 06 Dec 2026 16:56:04 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-06-01/artwork-2026-12-06.jpg"/>
       <itunes:duration>32:56</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-07</title>
+      <description>In this episode:
+- The AI Daily Brief: Artificial Intelligence News and Analysis: 15 Ways to Do More With AI Right Now https://open.spotify.com/episode/44hxtMmgSTPwVsOlBedNfs
+- The Bill Simmons Podcast: A New Pats Savior, the Feel-Good Browns, ‘I Play Rocky,’ and Guess the Lines With Cousin Sal https://open.spotify.com/episode/0Gz1QFvc6C5UfS49EVeUPl
+- Modern Wisdom: Red Rising: An Excessive Deep Dive With The Author - Pierce Brown - #1186 https://open.spotify.com/episode/5Kzt9HljAm1SLLXAACLvkK
+- The Peter Attia Drive: #418 ‒ Understanding arthritis: causes, diagnosis, current treatments, and the promise of emerging therapies | David Felson, M.D., M.P.H. https://open.spotify.com/episode/3KQSe7Kr3y5SGi5tnGrYQ1
+- The Prestige TV Podcast: ‘The Gilded Age’ Season 4, Episode 6: Love Is in the Air https://open.spotify.com/episode/6nMXQnQdk9JakfXjG3snDr
+- The Race F1 Podcast: Abu Dhabi GP: How McLaren lost out to Red Bull twice https://open.spotify.com/episode/6ZOj0exSfBK3r9c2bJrScN
+- The Ringer F1 Show: 2026 Abu Dhabi Grand Prix Review https://open.spotify.com/episode/1XrzDVkG2g6zDtbB0ggJyN</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-07-01/killen-time-2026-12-07.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-07-01/killen-time-2026-12-07.mp3" length="27804066" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 12:41:59 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-07-01/artwork-2026-12-07.jpg"/>
+      <itunes:duration>28:08</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
