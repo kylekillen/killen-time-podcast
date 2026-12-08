@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:42:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:59:31 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-03</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-03-01/killen-time-2026-08-03.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-03-01/killen-time-2026-08-03.mp3" length="74501980" type="audio/mpeg"/>
-      <pubDate>Mon, 03 Aug 2026 11:20:23 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-03-01/artwork-2026-08-03.jpg"/>
-      <itunes:duration>1:16:08</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-07</title>
       <description>Today's Killen Time Update.</description>
@@ -1125,6 +1115,46 @@
       <pubDate>Mon, 07 Dec 2026 12:41:59 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-07-01/artwork-2026-12-07.jpg"/>
       <itunes:duration>28:08</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-08</title>
+      <description>In this episode:
+- The a16z Show: Databricks CEO Ali Ghodsi: “AI Kind of Manages Me” https://open.spotify.com/episode/6oEWDDJRV1XSPs7QDfUpHP
+- The Intelligence from The Economist: Cryptonite: has AI cracked bitcoin? https://open.spotify.com/episode/2I9kk1QFdc2N56zfSqRRja
+- Blocked and Reported: Episode 334: Friendly Fire https://open.spotify.com/episode/4PFXI5WdmOpI3zOsZRlMFs
+- The Athletic NBA Daily: Grading NBA Teams’ First Quarter of the Season https://open.spotify.com/episode/71HiD9DJqkQfNuxiNKIeVJ
+- The Ringer Fantasy Football Show: Week 13 Recap: 1-2-3 Steelers, Pats Stuff Bills, Papa Purdy, Shedeur Bullies Bengals, Backup QB Bonzana, and Peahead Walker https://open.spotify.com/episode/6o0gQRabuCn2svH1vii2Bh
+- The Daily: El Niño Is Here, and It’s Brutal https://open.spotify.com/episode/7tYL58z7YMbFVoHZieq4X6
+- Conversations with Coleman: Ross Douthat on his Trump Interview, Nvidia, and God https://open.spotify.com/episode/08tkt5Fqa9eY1h5uw9qHi6
+- Brian Windhorst &amp; The Hoop Collective: Big Lessons Learned In NBA Cup Quarterfinals: Wemby’s Evolution Scary For NBA + Big Answers In Memphis? https://open.spotify.com/episode/7vlIQi2wOhqjLzqRBqIdQ1
+- Odd Lots: Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography https://open.spotify.com/episode/6IW1HBHNaP6hViFujjykxp
+- Huberman Lab: Master Focus, Learning and Creativity | Dr. Vinod Menon https://open.spotify.com/episode/6lpN0RRf6pThMerLyQMs7Z
+- The Ringer Fantasy Football Show: Chargers Fire Mike McDaniel. Plus, Week 14 Waiver Wire Adds, and Cloppers Anonymous https://open.spotify.com/episode/0WvOLRynhoDXWc50CBbPLd
+- LessWrong (Curated &amp; Popular): "Distributed AI training is less scary than I thought" by dan.parshall https://open.spotify.com/episode/6hAUhyi1OrMfZovNFMxqg8
+- Game Over with Max Kellerman and Rich Paul: Shedeur Shines, the MVP Race Is Wide Open, and Pittsburgh Just Keeps Winning https://open.spotify.com/episode/1iNY6RAx1dQgWA4Glfz9U9
+- The Town with Matthew Belloni: The Biggest Question for Each Major Studio and Streamer in 2027 https://open.spotify.com/episode/5aqIAXTNGdZZu162fp71wF
+- LessWrong posts by zvi: “AI Research Into Cryptography Is Paused” by Zvi https://open.spotify.com/episode/6VxQAWm2mh3ehzdtMstpQL
+- The Big Picture: The Snubs, Surprises, and WTFs of the Golden Globe Nominations. Plus: ‘Josephine’ With Beth de Araújo. https://open.spotify.com/episode/6X3d48M0EaifonVmHNKUnR
+- LessWrong posts by zvi: “Being Against Handoverism” by Zvi https://open.spotify.com/episode/691fbqox5WPaQUVmkbpQbs
+- LessWrong posts by zvi: “AI #197: Beware the Handover” by Zvi https://open.spotify.com/episode/4P99QAaQgeFyix6XjfyAie
+- LessWrong (Curated &amp; Popular): "Donald Knuth, Near The End" by hiblick https://open.spotify.com/episode/1wIcPmSSsm296N5PsEj5yE
+- LessWrong (Curated &amp; Popular): "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus" by Ruby https://open.spotify.com/episode/2EA9mRR8FjTLCpWCwG5t7R
+- LessWrong (Curated &amp; Popular): "Checking an AI’s homework" by joanv https://open.spotify.com/episode/38WJ2OT2jldHlMaaFkYxZD
+- LessWrong posts by zvi: “Congress Roasts Jensen Huang” by Zvi https://open.spotify.com/episode/6j84VsTPsAvKAiNUi5nL6V
+- LessWrong (Curated &amp; Popular): "The Seven Virtues of Informing" by Ben Pace https://open.spotify.com/episode/7BorKhUhROoivXxlo4J5p5
+- LessWrong posts by zvi: “AI Makes Breakthroughs in Cryptography” by Zvi https://open.spotify.com/episode/4Y9dxtXDIBHVEK25DtDbzy
+- The AI Daily Brief: Artificial Intelligence News and Analysis: AI Reignites the Fight Over Who Controls Encryption https://open.spotify.com/episode/06ILQ6zzM6vYnaKQojLc5f
+- The Big Wos Show: NBA Cup Semifinal Preview: Celtics @ Hawks + Spurs @ Grizzlies https://open.spotify.com/episode/65NZwqV54KmiiaPxXUdGQF
+- Yahoo Sports NBA: Panic time for Knicks, Cavs &amp; OKC? + AD trade rumors &amp; NBA Cup preview with Noah Eagle | The Kevin O'Connor Show https://open.spotify.com/episode/3Ly8MxinTh6zw0dSZV3tJH
+- The Kevin O'Connor Show: Panic time for Knicks, Cavs &amp; OKC? + AD trade rumors &amp; NBA Cup preview with Noah Eagle https://open.spotify.com/episode/0kSvwMvgR2CIloNm0Qp8kW
+- The Zach Lowe Show: The Wide-Open East! Plus, Spurs or the Field, the Knicks’ Struggles, and More! https://open.spotify.com/episode/7rqgKJvZzz7VNKlp6JA08k
+- The Market Huddle: UNTIL WE GET THE BREAK (Guest: Mark Farrington) https://open.spotify.com/episode/4ZK7BePeXNWuRMq2uuoXqa</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-08-01/killen-time-2026-12-08.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-08-01/killen-time-2026-12-08.mp3" length="77682987" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 12:58:44 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-08-01/artwork-2026-12-08.jpg"/>
+      <itunes:duration>1:20:03</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
