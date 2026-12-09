@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:59:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:48:48 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-07</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-07-01/killen-time-2026-08-07.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-07-01/killen-time-2026-08-07.mp3" length="71171854" type="audio/mpeg"/>
-      <pubDate>Fri, 07 Aug 2026 11:30:37 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-07-01/artwork-2026-08-07.jpg"/>
-      <itunes:duration>1:12:42</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-08</title>
       <description>Today's Killen Time Update.</description>
@@ -1155,6 +1145,29 @@
       <pubDate>Tue, 08 Dec 2026 12:58:44 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-08-01/artwork-2026-12-08.jpg"/>
       <itunes:duration>1:20:03</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-09</title>
+      <description>In this episode:
+- The a16z Show: AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg https://open.spotify.com/episode/3x0qP0h2CCHxhDqBQrlD9e
+- The Athletic NBA Daily: Steph Curry Returns + Scottie Barnes Ties a Raptors Record https://open.spotify.com/episode/4BvnCjWsJoboOONVHosio6
+- Plain English with Derek Thompson: Sleep Is About to Have Its GLP-1 Moment https://open.spotify.com/episode/7ttEqse9XyNUNP3bQrYbVJ
+- Pod Save America: Which Way, AOC? https://open.spotify.com/episode/3qdmFoStnT9pkcnZPYq5TC
+- The Intelligence from The Economist: How to tame your dragon: out-making China https://open.spotify.com/episode/26DBiKCLa1CWiEoN50qZfJ
+- The Daily: The Secret Money Behind Trump’s D.C. Makeover https://open.spotify.com/episode/4IZlJ1aW6LTwamizxB7OM8
+- Scaling Laws: Live at ASU Law with Dr. Nathan Johnson on Energy Abundance https://open.spotify.com/episode/4SkDWN2Ka5iaWf5LCCuM6k
+- The Watch: The Top 10 TV Shows of 2026 https://open.spotify.com/episode/6MGOE9DUtMkcprc9KEOcll
+- The Rewatchables: ‘Any Given Sunday’ Live From Seattle With Bill Simmons, Chris Ryan, Van Lathan, and Mallory Rubin https://open.spotify.com/episode/2J6u8jaPHa4nBtvu0cQEfT
+- The Ringer NBA Show: Mailbag: Weird-Skill All-Stars, La Croix Comps, and More. Also: A Cupdate. | Group Chat https://open.spotify.com/episode/26D7RN14ipeGKzcVdeYWwa
+- LessWrong posts by zvi: “RTFB: California Bills AB 1 and SB 27” by Zvi https://open.spotify.com/episode/6UZaPlddIMi8tvApbfm8NZ
+- The Bill Simmons Podcast: An NBA Power Poll, Wemby’s Shadow and Kings vs. Pelicans for the Dysfunction Title With Zach Lowe https://open.spotify.com/episode/3ELNVl96c0sFt9wkj3IeWS
+- 80,000 Hours Podcast: Daria Levin on what AI safety people are bringing to therapy right now https://open.spotify.com/episode/3fjlhMtPVlvMDP9cYtkASj</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-09-01/killen-time-2026-12-09.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-09-01/killen-time-2026-12-09.mp3" length="49309696" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 12:47:56 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-09-01/artwork-2026-12-09.jpg"/>
+      <itunes:duration>50:27</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
