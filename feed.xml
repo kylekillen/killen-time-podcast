@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:40:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:59:25 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-09</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-09-01/killen-time-2026-08-09.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-09-01/killen-time-2026-08-09.mp3" length="76156755" type="audio/mpeg"/>
-      <pubDate>Sun, 09 Aug 2026 11:24:17 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-09-01/artwork-2026-08-09.jpg"/>
-      <itunes:duration>1:17:57</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-14</title>
       <description>Today's Killen Time Update.</description>
@@ -1168,6 +1158,35 @@
       <pubDate>Thu, 10 Dec 2026 12:39:18 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-10-01/artwork-2026-12-10.jpg"/>
       <itunes:duration>7:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-10</title>
+      <description>In this episode:
+- The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald: New https://open.spotify.com/episode/0r7b1OEUJz3EyndEA75jcu
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The Quiet Nationalization of AI https://open.spotify.com/episode/3xL8xwKwILO4GZ8EtBcTzA
+- The Town with Matthew Belloni: Hollywood’s Hottest Unmade Scripts and the State of Screenwriting in 2026 https://open.spotify.com/episode/4Ey09IYsF8cGFDSv0L9l3i
+- LessWrong (Curated &amp; Popular): "You are gifted a horse." by jwfiredragon https://open.spotify.com/episode/2rZ17owtrUnS8sMi8Euh9E
+- The Big Wos Show: Can Boston Slow Down Wemby in the NBA Cup Final? | Steph &amp; Haliburton Return https://open.spotify.com/episode/21MHhq2EWNgBwgntBQUCM4
+- The Athletic NBA Daily: NBA Trades that NEED to happen + Mikel Brown Jr. | Slam N Jam LIVE https://open.spotify.com/episode/2LnipOqQskc8brmqPdFYjT
+- The Race F1 Podcast: Was F1 2026 a good or a bad season? https://open.spotify.com/episode/3NvxcuAV629J8PZoy1oC9i
+- The Ringer F1 Show: The Winners and Losers of the 2026 F1 Season https://open.spotify.com/episode/0jAftRwo07omXcuxlmnt6O
+- Moonshots with Peter Diamandis: Why Elon Musk's Tesla–SpaceX Merger Collapsed (and When It Comes Back) | EP#320 https://open.spotify.com/episode/2Jyz4RuUGR0Ullob6XmSTT
+- The Big Picture: The Top Five Movies of 2026 https://open.spotify.com/episode/0YJnSpbdDqrq7lAYoG5aRC
+- The Every Podcast: Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In https://open.spotify.com/episode/2dphtm8tijXgwZPAYNviIv
+- LessWrong posts by zvi: “Exploring Perplexity and How to Pace the Frontier” by Zvi https://open.spotify.com/episode/75IUX7KW9vTr0hr5HmINUh
+- The a16z Show: The Parts Bottlenecking American Manufacturing | Amca https://open.spotify.com/episode/07SmhUKGrbQIqrDPKbLSFW
+- How I Write: Yiyun Li: Writing Can't Be Taught, But Reading Can | How I Write https://open.spotify.com/episode/105KKyL0O81PTBFD82TOXq
+- Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work: Earlier https://open.spotify.com/episode/0s1yEi7lUkp3xwRuRRofmz
+- The Intelligence from The Economist: Alternative vote: the AfD’s win in Saxony-Anhalt https://open.spotify.com/episode/7950BhYCx3l8nnpwWWL9KD
+- The Athletic NBA Daily: Celtics-Hawks &amp; Spurs-Grizzlies NBA Cup Reaction https://open.spotify.com/episode/170OfwM4KhSTYPGQHAr16w
+- The Daily: Inside the Freakout Over Encryption https://open.spotify.com/episode/0OTHghx2bqvizHNLsblx1B
+- The Ezra Klein Show: Barack Obama’s Advice to the Incoming Democrats https://open.spotify.com/episode/0pdDtywZvmL8JZ3CKxW4lf</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-10-02/killen-time-2026-12-10.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-10-02/killen-time-2026-12-10.mp3" length="52754754" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 14:58:34 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-10-02/artwork-2026-12-10.jpg"/>
+      <itunes:duration>53:56</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
