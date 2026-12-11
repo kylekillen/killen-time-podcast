@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:59:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:48:26 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-14</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-14-01/killen-time-2026-08-14.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-14-01/killen-time-2026-08-14.mp3" length="76995420" type="audio/mpeg"/>
-      <pubDate>Fri, 14 Aug 2026 11:43:15 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-14-01/artwork-2026-08-14.jpg"/>
-      <itunes:duration>1:18:46</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-22</title>
       <description>Today's Killen Time Update.</description>
@@ -1187,6 +1177,32 @@
       <pubDate>Thu, 10 Dec 2026 14:58:34 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-10-02/artwork-2026-12-10.jpg"/>
       <itunes:duration>53:56</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-11</title>
+      <description>In this episode:
+- Brian Windhorst &amp; The Hoop Collective: Previewing NBA Trade Season: AD Trade Market &amp; Major Moves To Watch + Big Expansion Update https://open.spotify.com/episode/2V7xMBLDd5fxg9ham7KQjO
+- The Ringer Fantasy Football Show: Friday Mailbag! Plus, the Biggest Games of Week 14. https://open.spotify.com/episode/0hhWvcrDuXsmaMLVOLJTC5
+- The Town with Matthew Belloni: The Indie Studio Strategy Behind This Year’s Oscar Darlings https://open.spotify.com/episode/3sZBBWz2BjUU0n1j6XIckO
+- Odd Lots: How Expropriation Is Creating a New Age of State Capitalism https://open.spotify.com/episode/5jLiVt1iV1xxufNuRBihnJ
+- Game Over with Max Kellerman and Rich Paul: Tyson Fury vs Anthony Joshua Preview, Plus the NFL’s Hottest Headlines https://open.spotify.com/episode/6sO8dkhHByncAsUHRdjeJG
+- The Athletic NBA Daily: Trey Murphy for Michael Porter Jr. Trade + Cavs are in TROUBLE | Slam N Jam https://open.spotify.com/episode/41MCxFDMiF3JgVcaECLIEP
+- The Bill Simmons Podcast: A Tough Pats Loss, Shedeur’s Chance, a Vegas NBA Team, a Mega-Mailbag, and Week 14 Picks With Tom Pelissero and Joe House https://open.spotify.com/episode/7wB7U96J0Z0t9GgSQvyJRG
+- Astral Codex Ten Podcast: Links For November 2026 https://open.spotify.com/episode/0IveGVjChuQZBKqNN1oqaL
+- Astral Codex Ten Podcast: Your Book Review: The History And Adventures Of An Atom https://open.spotify.com/episode/4O91Z4foo55eyYlR6Wmtfx
+- Astral Codex Ten Podcast: Links For October 2026 https://open.spotify.com/episode/3rYe0c8KmQzKBO6Nvoeqk4
+- The Watch: ‘A Knight of the Seven Kingdoms’ S2 Teaser, ‘Twin Peaks: The Game,’ and ‘The Altruists.’ Plus, Quinn Shephard on Creating ‘The Body.’ https://open.spotify.com/episode/0ZbhxpVtkSDjjcS7PWhRm4
+- "The Cognitive Revolution": AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole &amp; the Rise of Open-Ended AI https://open.spotify.com/episode/0TMntZZaXMgvF8u98QRDtW
+- The AI Daily Brief: Artificial Intelligence News and Analysis: I Made 47 Predictions About AI. Here’s How I Did https://open.spotify.com/episode/2FuoszWyTKuH6RxRhnhfF6
+- Yahoo Sports NBA: Expansion’s coming, trade buzz &amp; NBA Cup preview with Tom Haberstroh + Draft Class with Tate Frazier | The Kevin O'Connor Show https://open.spotify.com/episode/7LNwp6ffWTRZIX2TlScAAT
+- The Kevin O'Connor Show: Expansion’s coming, trade buzz &amp; NBA Cup preview with Tom Haberstroh + Draft Class with Tate Frazier https://open.spotify.com/episode/3YxpauzNGiWvBFL1ybdttb
+- The Zach Lowe Show: Biggest NBA Stories … So Far. Plus, Best Teams For AD, and Rough All-NBA Teams. https://open.spotify.com/episode/71hz8j5UTVGYmrRPxkriQ8</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-11-01/killen-time-2026-12-11.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-11-01/killen-time-2026-12-11.mp3" length="58881427" type="audio/mpeg"/>
+      <pubDate>Fri, 11 Dec 2026 12:47:39 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-11-01/artwork-2026-12-11.jpg"/>
+      <itunes:duration>1:00:16</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
