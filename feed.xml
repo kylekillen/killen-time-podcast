@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:48:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:44:32 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-22</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-22-01/killen-time-2026-08-22.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-22-01/killen-time-2026-08-22.mp3" length="61330482" type="audio/mpeg"/>
-      <pubDate>Sat, 22 Aug 2026 16:33:53 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-22-01/artwork-2026-08-22.jpg"/>
-      <itunes:duration>1:02:29</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-23</title>
       <description>Today's Killen Time Update.</description>
@@ -1203,6 +1193,30 @@
       <pubDate>Fri, 11 Dec 2026 12:47:39 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-11-01/artwork-2026-12-11.jpg"/>
       <itunes:duration>1:00:16</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-12</title>
+      <description>In this episode:
+- Plain English with Derek Thompson: How Bad Could the Nvidia Scandal Get? (Live!) https://open.spotify.com/episode/16ztAbIZ4zWmGX1Dr64JfO
+- Hard Fork: The Chips at the Center of Everything https://open.spotify.com/episode/1VkgvBuXjdmfAtjBG2mTEb
+- The a16z Show: The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky https://open.spotify.com/episode/44EpVTM3IJCwuDdgMx2vBo
+- Freakonomics Radio: 699. Is a Chatbot as Good as a Therapist? https://open.spotify.com/episode/72fyQR4C8RLVePuvYTkJGF
+- The Big Picture: The 10 Best Performances of 2026. Plus: Jesse Eisenberg on ‘The Debut’! https://open.spotify.com/episode/7eBIbKuRCJ2KgEyuaRj795
+- Pod Save America: Ossoff or OssON? https://open.spotify.com/episode/4CBahgjVLi5iSMyIJLm34n
+- The Daily: The Supreme Court Weighs In on Third-Country Deportations https://open.spotify.com/episode/1vGGUNdWscFd2RZSdje1Ih
+- The Intelligence from The Economist: Hasta la vista, Bibi: Israel gets a new government https://open.spotify.com/episode/43FtJrmpSwkTcuRLCSisB6
+- Complex Systems with Patrick McKenzie (patio11): Evil Inc. automates its back office https://open.spotify.com/episode/0FCJxcClV1BYZV0iA2m4kz
+- Moonshots with Peter Diamandis: The Year of Dario Amodei: TIME's Person of the Year and the Race to Superintelligence | EP#321 https://open.spotify.com/episode/6SiJs9YZRQ5BeI9bpfjo4x
+- 80,000 Hours Podcast: Our plea for AI lab staff to learn from nuclear history https://open.spotify.com/episode/50nEe3rouZcYwqv1z2JUtp
+- Machine Gods: Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta https://open.spotify.com/episode/3wrC7G2qOiyuYVWCtaN6Vu
+- Inside Anthropic: What could AI help us discover? https://open.spotify.com/episode/6SVXWRszPJVx9Tq5xCqSqA
+- Inside Anthropic: Welcome to Anthropic https://open.spotify.com/episode/2p0qNWWivLCsrkhjwMUdgU</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-12-01/killen-time-2026-12-12.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-12-01/killen-time-2026-12-12.mp3" length="43964519" type="audio/mpeg"/>
+      <pubDate>Sat, 12 Dec 2026 12:43:38 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-12-01/artwork-2026-12-12.jpg"/>
+      <itunes:duration>44:52</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
