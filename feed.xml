@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:44:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:42:44 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-23</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-23-01/killen-time-2026-08-23.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-23-01/killen-time-2026-08-23.mp3" length="73768669" type="audio/mpeg"/>
-      <pubDate>Sun, 23 Aug 2026 11:42:05 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-23-01/artwork-2026-08-23.jpg"/>
-      <itunes:duration>1:15:09</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-28</title>
       <description>Today's Killen Time Update.</description>
@@ -1217,6 +1207,25 @@
       <pubDate>Sat, 12 Dec 2026 12:43:38 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-12-01/artwork-2026-12-12.jpg"/>
       <itunes:duration>44:52</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-13</title>
+      <description>In this episode:
+- LessWrong (Curated &amp; Popular): "The Stop AI Now (SAIN) Plan" by David Scott Krueger https://open.spotify.com/episode/6D9c0plfsFMRNWtqslV3Fh
+- The Athletic NBA Daily: Spurs vs. Celtics | NBA Cup Final Reaction https://open.spotify.com/episode/0rzikdR1maXJ70ngBhmiZq
+- The Daily: Sarah Huckabee Sanders Says MAGA Isn’t Dead https://open.spotify.com/episode/1u0wz7gynPPRN6IjbsTzB6
+- The a16z Show: What If Superintelligence Belonged to Everyone? | Prime Intellect https://open.spotify.com/episode/4sBaHbcemyimey8iIDdsmu
+- The Race F1 Podcast: Tech Show: The best and worst F1 tech of 2026 https://open.spotify.com/episode/64Ot7NVJkwe7Yf85BSoXES
+- Modern Wisdom: Why Ambitious Men Struggle To Find Love - Riley Green (live performance) - #1188 https://open.spotify.com/episode/6uusgq1sB9zzwfnyehtmJ4
+- The Kevin O'Connor Show: Celtics-Spurs NBA Cup reaction, MPJ-Murphy trade &amp; Silver’s realignment plans with Es Baraheni https://open.spotify.com/episode/1mVK0lY9wc89q24Umtnjfj
+- The Big Wos Show: Did the Pelicans Blow the Trey Murphy-MPJ Trade? https://open.spotify.com/episode/1QEHKLWv6YcwHHUJI7jr8w
+- The AI Daily Brief: Artificial Intelligence News and Analysis: An AI Pause Is Becoming a Real Possibility https://open.spotify.com/episode/0WTgF7t9DCEbb3rOhM4fee</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-13-01/killen-time-2026-12-13.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-13-01/killen-time-2026-12-13.mp3" length="29609580" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 12:41:57 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-13-01/artwork-2026-12-13.jpg"/>
+      <itunes:duration>29:42</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
