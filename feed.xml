@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:42:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:44:16 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-28</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-28-01/killen-time-2026-08-28.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-28-01/killen-time-2026-08-28.mp3" length="76438683" type="audio/mpeg"/>
-      <pubDate>Fri, 28 Aug 2026 11:02:02 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-28-01/artwork-2026-08-28.jpg"/>
-      <itunes:duration>1:18:15</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-30</title>
       <description>Today's Killen Time Update.</description>
@@ -1226,6 +1216,27 @@
       <pubDate>Sun, 13 Dec 2026 12:41:57 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-13-01/artwork-2026-12-13.jpg"/>
       <itunes:duration>29:42</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-14</title>
+      <description>In this episode:
+- The a16z Show: The Five Worlds of Computing | Tim Roughgarden on P vs. NP https://open.spotify.com/episode/3rXTeSdXpLn88hhH4b8ZdD
+- The Daily: 2026 Was the Year of … https://open.spotify.com/episode/6fF0HSZwAHMQM5psV9KSG3
+- Pod Save America: The Super Unintelligence of Trump’s AI Policy https://open.spotify.com/episode/67ZMNRRIg86QREtsga9KgZ
+- LessWrong (Curated &amp; Popular): "Ambitious mechanistic estimation" by Jacob_Hilton https://open.spotify.com/episode/1EZO1rCaBACyqvp4RtFcqY
+- LessWrong (Curated &amp; Popular): "On Pretraining Data Filtering" by Antra Tessera https://open.spotify.com/episode/3szmyiSzXPAw7SA903tWOg
+- LessWrong posts by zvi: “Alignment: Fake It Until You Make It” by Zvi https://open.spotify.com/episode/39SrWKPYPD1GfHOePCIdxF
+- The Bill Simmons Podcast: Superhero Josh, Super-Creaky Pat, Heart Attack Bo, Zombie Herbert, Week 14 Takeaways, and Guess the Lines With Cousin Sal https://open.spotify.com/episode/1Z5tf0Z9kGELuCukcZ4vqA
+- Modern Wisdom: “Most Incels Don’t Actually Hate Women.” - Andrew Thomas &amp; George TinMen - #1189 https://open.spotify.com/episode/0UvjJHUPXZQaAokIze3uEn
+- The Peter Attia Drive: #419 – AMA #92: Peter evaluates shilajit, retatrutide, vagus nerve stimulation, vibration plates, and colostrum—Proven, promising, fuzzy, noise, or nonsense? https://open.spotify.com/episode/09t2GMD5pXuKQKyr8esaki
+- The Prestige TV Podcast: ‘The Gilded Age’ Season 4, Episode 7: Larry Has His First Idea https://open.spotify.com/episode/6JovECMiuQRBs70Hqv7N5H
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The AI Gap Is Becoming a Chasm https://open.spotify.com/episode/09k1c1LaDXwPBcjJWSu3ML</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-14-01/killen-time-2026-12-14.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-14-01/killen-time-2026-12-14.mp3" length="41662347" type="audio/mpeg"/>
+      <pubDate>Mon, 14 Dec 2026 12:43:25 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-14-01/artwork-2026-12-14.jpg"/>
+      <itunes:duration>42:36</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
