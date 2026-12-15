@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:44:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:53:58 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-30</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-30-01/killen-time-2026-08-30.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-30-01/killen-time-2026-08-30.mp3" length="64358128" type="audio/mpeg"/>
-      <pubDate>Sun, 30 Aug 2026 13:27:56 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-30-01/artwork-2026-08-30.jpg"/>
-      <itunes:duration>1:05:35</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-08-31</title>
       <description>Today's Killen Time Update.</description>
@@ -1237,6 +1227,38 @@
       <pubDate>Mon, 14 Dec 2026 12:43:25 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-14-01/artwork-2026-12-14.jpg"/>
       <itunes:duration>42:36</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-15</title>
+      <description>In this episode:
+- The Ringer Fantasy Football Show: Week 14: Mahomes Meltdown, Josh Ices Green Bay, Pointing is Illegal, Herbert Reborn, Surging Seahawks, Shedeur Shenanigans, Chuba Hubba, and Drunk Dean Martin https://open.spotify.com/episode/6y3EIrshBKH1ZFvVGBoJJZ
+- The Intelligence from The Economist: Cannes opener: Lisnard’s French-election surge https://open.spotify.com/episode/2QY0ZFagLBIg898mzpjWlB
+- Blocked and Reported: Episode 335: Ruffled Feathers https://open.spotify.com/episode/3wi3hN7JeE1dfVJTtiTftH
+- The Athletic NBA Daily: The Knicks are Slumping + Fake Trade Exploration https://open.spotify.com/episode/6wdb64wIqLNODn0dEUF2fM
+- The a16z Show: The New Theory of the Game | Reid Hoffman on Building in the AI Era https://open.spotify.com/episode/7mUuBN2k09NOeHVoxmfIyv
+- The Daily: How a Tiny Chip Became America’s Biggest Weapon https://open.spotify.com/episode/0WurBcDWmpy4mZcTMXwUMV
+- Conversations with Coleman: How Progressive Ideas Set Minority Students Back https://open.spotify.com/episode/1sUnlTLWj4PgRmG1oY0Irq
+- Brian Windhorst &amp; The Hoop Collective: Drama Brewing With Pelicans? + Celtics Expose Spurs’ Flaws &amp; Concern For Cavs | Hoop Collective https://open.spotify.com/episode/5CdWOkhN3dfcDzsR8UmZQy
+- Odd Lots: Lina Khan on the Right Way to Regulate AI https://open.spotify.com/episode/3qT3nXUzWN0NJkemZwrNTf
+- Huberman Lab: Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman https://open.spotify.com/episode/5uhWxOmjrfwwRBFwDr0FPe
+- The Watch: ‘Black Doves’ Creator Joe Barton on What Goes Into Crafting Spy TV, Working With Keira Knightley and Ben Whishaw, and Writing a ‘Bourne’ Movie https://open.spotify.com/episode/3fC5iajD0CIOe6ciPgvTfk
+- The Town with Matthew Belloni: James Cameron to Skydance, World Cup to Netflix, Fox’s Tantrum, and Peacock’s Name Change https://open.spotify.com/episode/1Z3Oil6F2aZspvUgP9K9r1
+- The Ringer NBA Show: Welcome to Trade Season: The Trey Murphy Deal, Saving the Nuggets, Buy-Low Candidates, and More | Group Chat https://open.spotify.com/episode/1LCPcL7AVq6l2TKg8j76kZ
+- Game Over with Max Kellerman and Rich Paul: Superman Josh Allen Is Back, LaFleur’s Game Management, and Is Purdy the Clear-Cut MVP? https://open.spotify.com/episode/66MAAKGbKENEQW0eEefWpo
+- The Big Wos Show: Celtics Stun Spurs In NBA Cup Final | Are LeBron, Embiid &amp; The 76ers Too Old? https://open.spotify.com/episode/1rt8bp4JkJ7ea3ROooIYg9
+- The AI Daily Brief: Artificial Intelligence News and Analysis: How GPT-6.3 Astra Changes What You Can Build With AI https://open.spotify.com/episode/52NByh65enalqYbx4vMI9k
+- Yahoo Sports NBA: Rookie takeover, phony contenders &amp; rise of Wolves with Antonio Daniels + Shedeur Sanders’ breakout &amp; Bill Belichick’s future with Jori Epstein | The Kevin O'Connor Show https://open.spotify.com/episode/0dcjPGj60XC65fpOUBUu1B
+- Hidden Brain: The Cure for Self-Importance https://open.spotify.com/episode/6NxYKt6acPeP1MAKAnqN1P
+- The Zach Lowe Show: Headline Monday! Which Three Teams Are Rising, and Which Are Falling? Plus, Fake Donovan Mitchell Trades. https://open.spotify.com/episode/1BpoGi0sCVauKCvdvFvpBI
+- LessWrong (Curated &amp; Popular): "Some weird things about chips: part 1" by agg https://open.spotify.com/episode/2XhD6wMFEoSEwIzIEPriai
+- The Race F1 Podcast: Why has Vasseur left Ferrari - and who replaces him? https://open.spotify.com/episode/7dO2PGSQjRpfG8wpEwGnkK
+- LessWrong posts by zvi: “Astra 6.3: The System Card” by Zvi https://open.spotify.com/episode/2SCdsrzTun54jsGVku2gfs</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-15-01/killen-time-2026-12-15.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-15-01/killen-time-2026-12-15.mp3" length="71329306" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 12:53:05 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-15-01/artwork-2026-12-15.jpg"/>
+      <itunes:duration>1:13:15</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
