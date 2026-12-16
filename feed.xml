@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:53:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:05:10 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-08-31</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-31-01/killen-time-2026-08-31.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-31-01/killen-time-2026-08-31.mp3" length="72339511" type="audio/mpeg"/>
-      <pubDate>Mon, 31 Aug 2026 11:11:35 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-08-31-01/artwork-2026-08-31.jpg"/>
-      <itunes:duration>1:13:54</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-01</title>
       <description>Today's Killen Time Update.</description>
@@ -1259,6 +1249,46 @@
       <pubDate>Tue, 15 Dec 2026 12:53:05 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-15-01/artwork-2026-12-15.jpg"/>
       <itunes:duration>1:13:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-16</title>
+      <description>In this episode:
+- LessWrong (Curated &amp; Popular): "Let’s not abandon the hope of alignment moonshots" by Ihor Kendiukhov https://open.spotify.com/episode/12s3pgw6DfXI81tsP6MR9F
+- Plain English with Derek Thompson: Your Phone Makes Humanity Smarter and You Dumber https://open.spotify.com/episode/4nOuDG6q07VOLG8ojjtfXp
+- The a16z Show: AI Needs a New Capital Playbook | Alan Waxman https://open.spotify.com/episode/79JV4iYC6gWL5hQ2DB0GCF
+- Pod Save America: Lil’ Marco’s Big Decision https://open.spotify.com/episode/1UqnUKmhJ3VSXtnpkfzYEp
+- The Intelligence from The Economist: Promises land: an inquiry into October 7th https://open.spotify.com/episode/17MoCSDoJKPXSAJoHVU7rl
+- The Daily: The Toll of E.P.A. Rollbacks in One Texas Town https://open.spotify.com/episode/760lTpAnLTLDi57jntpyV2
+- Scaling Laws: Live at Johns Hopkins with Ben Buchanan and Dean Ball https://open.spotify.com/episode/5t37SckPZqolm9mw6UOdaM
+- The Rewatchables: ‘21 Jump Street’ With Bill Simmons, Chris Ryan, and Craig Horlbeck https://open.spotify.com/episode/2xAFRvUYCD0U4yPes2fkiN
+- The Ringer Fantasy Football Show: Week 15 Waiver Wire Adds https://open.spotify.com/episode/4JAZZwKW1nQztxMeovH4I5
+- The Town with Matthew Belloni: A Top Dealmaker’s Media M&amp;A Predictions for 2027 (Part 1) https://open.spotify.com/episode/1zmEgsVZi5XckrazMmzKaT
+- The Ringer NBA Show: 9 Trade Machine Ideas! | Real Ones https://open.spotify.com/episode/3YRPS5e6qkKDfsStu8wbWD
+- Game Over with Max Kellerman and Rich Paul: LeBron’s Hole-in-One, Anthony Davis’s Trade Market, and is Jeremiah Smith the Best WR Prospect Ever? https://open.spotify.com/episode/5wWJPpYkOfPQKvfon1TndY
+- The Big Picture: Best Picture Power Rankings and the Winners and Losers of the Oscars Shortlist. Plus: The Legend Mike Leigh! https://open.spotify.com/episode/392ivx2e2k93KewV7Q3HhL
+- Freakonomics Radio: Is Screen Time as Poisonous as We Think? (Update) https://open.spotify.com/episode/6HrnQptGFr5L1BFs8YwAmk
+- The Bill Simmons Podcast: Larry David and Doc Rivers on Knicks Fans, Sports Fan Bigamy, Rule Changes, Best Records, and Golf Etiquette. Plus, Kevin Wildes on the Pats. https://open.spotify.com/episode/5V3VP9OBv1fWep99cyKhFK
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The Next Big Shift in How We Use AI https://open.spotify.com/episode/6R3qHr1oF6QFBrp9zGHZQM
+- Moonshots with Peter Diamandis: OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day at 1/10th the Cost | EP #322 https://open.spotify.com/episode/5F6ZD93jhNbfOuGMEJnwL2
+- The Race F1 Podcast: Debating our top 10 drivers of F1 2026 https://open.spotify.com/episode/1wVCgkwNUxmgdjDNtKtgae
+- Yahoo Sports NBA: Rockets Check-in, What to make of the Thunder &amp; Warriors + Fever move on from Stephanie White, WNBA schedule release | The Dunker Spot https://open.spotify.com/episode/5Yqm349RCsw3vDqlhbjREH
+- "The Cognitive Revolution": The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books &amp; Outcome Pricing https://open.spotify.com/episode/4taWOeeqLrP5QTienizBkf
+- AI Summer: Ed Niedermeyer on Tesla’s long history of self-driving hype https://open.spotify.com/episode/5C5UvOBvtWHVD8VTCeW8f2
+- LessWrong posts by zvi: “Almost Everybody Likes Astra 6.3” by Zvi https://open.spotify.com/episode/1BjSJa5pIKn440FKAAtR1x
+- The Prestige TV Podcast: The Nepo Baby Draft 
+- Brian Windhorst &amp; The Hoop Collective: Assessing Key Contenders In Eastern Conference + Lakers-Charter Drama Explained 
+- The Ringer Fantasy Football Show: Power Ranking Things We Should Have Seen Coming This Season, NSFW Fantasy Court, Stupid Court, and Javonte Williams’s Surprising Trade Value 
+- Machine Gods: Can AI Cure Diseases? OpenAI's Nonprofit Is Betting On It https://www.npr.org/2026/12/16/nx-s1-6080389/can-ai-cure-diseases-openais-nonprofit-is-betting-on-it
+- The Athletic NBA Daily: Victor Wembanyama Rescues the Spurs in Cleveland https://shows.acast.com/the-athletic-nba-daily/episodes/victor-wembanyama-rescues-the-spurs-in-cleveland
+- The a16z Show: The Big Ideas Shaping 2027 https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB
+- The Daily: A New, Fragile Coalition Takes Power in Israel https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: The great stall: China’s growth challenges https://shows.acast.com/theintelligencepodcast/episodes/the-great-stall-chinas-growth-challenges</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-16-01/killen-time-2026-12-16.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-16-01/killen-time-2026-12-16.mp3" length="99183530" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 13:04:19 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-16-01/artwork-2026-12-16.jpg"/>
+      <itunes:duration>1:42:06</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
