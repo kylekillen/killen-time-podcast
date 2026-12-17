@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:05:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:12 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-01</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-01-01/killen-time-2026-09-01.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-01-01/killen-time-2026-09-01.mp3" length="76393810" type="audio/mpeg"/>
-      <pubDate>Tue, 01 Sep 2026 11:04:58 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-01-01/artwork-2026-09-01.jpg"/>
-      <itunes:duration>1:18:09</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-02</title>
       <description>Today's Killen Time Update.</description>
@@ -1289,6 +1279,37 @@
       <pubDate>Wed, 16 Dec 2026 13:04:19 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-16-01/artwork-2026-12-16.jpg"/>
       <itunes:duration>1:42:06</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-17</title>
+      <description>In this episode:
+- Conversations with Tyler: Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI https://open.spotify.com/episode/2jOgdVKvZoDAUHmKMDCZHr
+- The Prestige TV Podcast: The Nepo Baby Draft https://open.spotify.com/episode/7GYGBWDAuEXoCXtvLrC0bk
+- The Ezra Klein Show: The Unlikely Coalition and Wild Deals That Beat Netanyahu https://open.spotify.com/episode/7lQpr6KrpE8ISJ8Hyz3FBh
+- LessWrong (Curated &amp; Popular): "Current Research Threads in Agent Foundations at Resolution" by SamEisenstat, Scott Garrabrant, abramdemski, Nisan, Kaarel, yams, Jeremy Gillen https://open.spotify.com/episode/6JxDPJo7S6nneEsMXjmH2q
+- The Big Wos Show: Is Damian Lillard's Career in Danger? Plus Jokic &amp; Morant Fight https://open.spotify.com/episode/5DVdxWKWBiz0n8M2qXzhLN
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The Two Great Fears Driving the AI Debate https://open.spotify.com/episode/4oLyJi1gAZRriIetTQ6rs8
+- The Athletic NBA Daily: Jamal Murray on the move? + Allen Graves Week | Slam N Jam LIVE https://open.spotify.com/episode/4M1qAu0Pkd5wFZ9D9HWatN
+- 80,000 Hours Podcast: Benjamin Todd on how this year’s trends could give us superhuman AGI in 18 months https://open.spotify.com/episode/4FMTY8hJkESN3K14WixZNa
+- The Every Podcast: Jev’s Cofounder Doesn’t Hold Back on Modern AI https://open.spotify.com/episode/6TMiAU3MZjXGOCUgOI1jg2
+- Huberman Lab: Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka
+- The Town with Matthew Belloni: A Top Dealmaker's Media M&amp;A Predictions for 2027 (Part 2) 
+- Modern Wisdom: How To Turn Your Pain Into Greatness - Sylvester Stallone - #1190 
+- The Race F1 Podcast: What Ferrari’s CEO told us about its search for a new F1 boss https://shows.acast.com/the-race-f1-podcast/episodes/what-ferraris-ceo-told-us-about-its-search-for-a-new-f1-boss
+- The Athletic NBA Daily: The End of the Aaron Gordon Era in Denver https://shows.acast.com/the-athletic-nba-daily/episodes/the-end-of-the-aaron-gordon-era-in-denver
+- The Daily: The Killing of Jacky Liang and the Reckoning It Provoked https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: Head in the sand: where is Saudi’s MBS? https://shows.acast.com/theintelligencepodcast/episodes/head-in-the-sand-where-is-saudis-mbs
+- Odd Lots: What a Major Compute Buyer Is Seeing in the Market Right Now https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute
+- Game Over with Max Kellerman and Rich Paul: Hall of Famer Eli Manning, Ranking Wemby as an All-Time Great, and a College Football Playoff Preview 
+- LessWrong (Curated &amp; Popular): "Probably Set Up Security Keys" by jefftk 
+- LessWrong (Curated &amp; Popular): "Elasticity of substitution: an extremely underrated concept" by Buck 
+- The Ezra Klein Show: Netanyahu Lost. Who Won? https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-17-01/killen-time-2026-12-17.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-17-01/killen-time-2026-12-17.mp3" length="64777573" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 12:59:30 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-17-01/artwork-2026-12-17.jpg"/>
+      <itunes:duration>1:06:51</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
