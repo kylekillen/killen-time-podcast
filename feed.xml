@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:11:11 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-02</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-02-01/killen-time-2026-09-02.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-02-01/killen-time-2026-09-02.mp3" length="74935227" type="audio/mpeg"/>
-      <pubDate>Wed, 02 Sep 2026 11:03:45 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-02-01/artwork-2026-09-02.jpg"/>
-      <itunes:duration>1:16:41</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-03</title>
       <description>Today's Killen Time Update.</description>
@@ -1310,6 +1300,46 @@
       <pubDate>Thu, 17 Dec 2026 12:59:30 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-17-01/artwork-2026-12-17.jpg"/>
       <itunes:duration>1:06:51</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-18</title>
+      <description>In this episode:
+- Manifold: 2026 in Review: Machine God and Global AI – #127 https://open.spotify.com/episode/5sgEXZnWCCsxpRUFAP097D
+- Sharp Tech with Ben Thompson: Building New Computers, OpenAI’s Skydive and Claude Widgets, Apple, Apps, and Physical World Moats https://open.spotify.com/episode/2qSPwoWHQZcsELFdmS2Pdr
+- Complex Systems with Patrick McKenzie (patio11): The microeconomics of Main Street https://open.spotify.com/episode/1H4UCiNCP0Zq5RVSe9zSqY
+- The Ringer Fantasy Football Show: Week 15 Preview, Bucky Irving Retires (?), NFL-College Football Playoff Doubleheader, and Eggnog https://open.spotify.com/episode/0SdyrcNvaIeuNTni1avllj
+- Odd Lots: Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027 https://open.spotify.com/episode/7JX2bUkWnEpTIjv40Q5EI0
+- The Bill Simmons Podcast: A Nuggets Life Raft, AD’s Future, a Mega-Mailbag, and Week 15 NFL Picks With Joe House and Tom Pelissero https://open.spotify.com/episode/7EM9eO2K02vKeBR7Xa1v1d
+- The Big Picture: ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Are Here. It’s Dune3Day with Griffin Newman, David Sims, and Denis Villeneuve! https://open.spotify.com/episode/4xRzd1Hx6wgnVQaXTN99Y7
+- LessWrong (Curated &amp; Popular): [Linkpost] "Fixing Recreational Math’s Most Disappointing Formula" by DaemonicSigil https://open.spotify.com/episode/3fuS9ulm2Us9ph3tx8KZ7L
+- The Watch: Nick Paley on the Making of ‘Phony.’ Plus, the ‘Narnia’ Trailer and ‘Behemoth!’ https://open.spotify.com/episode/7IGIBHu5Zm9vcSZISPzs3h
+- LessWrong (Curated &amp; Popular): "Why I like input controls for pacing AI development" by Sam Marks https://open.spotify.com/episode/4u2k1GCvLj5BXPbX3qTHUU
+- The AI Daily Brief: Artificial Intelligence News and Analysis: Why AI Job Anxiety Is So High When Unemployment Is So Low https://open.spotify.com/episode/5ZeApkIvpq4znIVlyJ34Bv
+- The Kevin O'Connor Show: Nuggets send Gordon to Clippers, AD trade speculation &amp; the NBA’s best and worst value contracts with Bobby Marks https://open.spotify.com/episode/1JrThUU3XLkRR6GyWkYUzR
+- The Zach Lowe Show: TRADE! Gordon to the Clippers. Could Denver Trade Murray, Too? Plus, AD or Embiid: Who’s a Better Fit With the 76ers? https://open.spotify.com/episode/4meWl7MmgeJFqGw2GiQlV7
+- 80,000 Hours Podcast: How chip audits could verify an AI slowdown without waiting for governments to act | Luisa Rodriguez https://open.spotify.com/episode/1oIAnANDOyccehIWjD4fBS
+- Inside Anthropic: The latest from our biology team https://open.spotify.com/episode/37WkOuXoOFmm8P3scpJx2D
+- The a16z Show: Why Venture Is Still Undersized | StepStone’s Brian Borton https://open.spotify.com/episode/1eZaSFnqePidWg8ohbPb0N
+- Moonshots with Peter Diamandis: 2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323 https://open.spotify.com/episode/0IWi04RK9PuJqVBOemqdJa
+- LessWrong (Curated &amp; Popular): "My Statement for Rhode Island v. OpenAI" by Geoffrey Irving, yams https://open.spotify.com/episode/0Qn81P8vsT0WMA2tkdQ0gH
+- Game Over with Max Kellerman and Rich Paul: Week 15 Playoff Implications and Seattle Back-to-Back Champs? Plus, Can You Trust Bo Nix? 
+- Plain English with Derek Thompson: Is Modern Life Making Us Antisocial? (Live!) 
+- Brian Windhorst &amp; The Hoop Collective: Kawhi Injury A Disaster For Raptors? + Watch Our For The Nuggets &amp; Huge Expansion Update 
+- Machine Gods: OpenAI’s Skydive Is Here + Joanna Stern on the Year of Yap https://www.npr.org/2026/12/18/nx-s1-6084222/openais-skydive-is-here-and-joanna-stern-on-the-year-of-yap
+- Freakonomics Radio: “The Greatest Piece of Participatory Art Ever Created” (Update) https://freakonomics.com
+- Hard Fork: 2026: The Most Surprising Year Ever in Tech https://www.nytimes.com/column/hard-fork
+- The Athletic NBA Daily: Kawhi Leonard Faces Another Extended Absence https://shows.acast.com/the-athletic-nba-daily/episodes/kawhi-leonard-faces-another-extended-absence
+- The a16z Show: The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO
+- Pod Save America: Trump on an (Epstein) Island https://audioboom.com/posts/8995792
+- The Daily: Defiance and Blame: The Commerce Secretary Goes Before Congress https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: The parent trap: jumping the queue at Disney https://shows.acast.com/theintelligencepodcast/episodes/the-parent-trap-jumping-the-queue-at-disney
+- The Ringer NBA Show: Denver Dumps Mr. Nugget. Plus, an NBA Gift Guide! | Group Chat </description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-18-01/killen-time-2026-12-18.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-18-01/killen-time-2026-12-18.mp3" length="97181804" type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 13:10:38 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-18-01/artwork-2026-12-18.jpg"/>
+      <itunes:duration>1:40:07</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
