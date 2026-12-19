@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:11:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:58:23 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-03</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-03-01/killen-time-2026-09-03.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-03-01/killen-time-2026-09-03.mp3" length="66872044" type="audio/mpeg"/>
-      <pubDate>Thu, 03 Sep 2026 11:00:21 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-03-01/artwork-2026-09-03.jpg"/>
-      <itunes:duration>1:08:12</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-05</title>
       <description>Today's Killen Time Update.</description>
@@ -1340,6 +1330,29 @@
       <pubDate>Fri, 18 Dec 2026 13:10:38 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-18-01/artwork-2026-12-18.jpg"/>
       <itunes:duration>1:40:07</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-19</title>
+      <description>In this episode:
+- LABOSS PODCAST: To Fix Government, Fix the Incentives | OPM Director Scott Kupor | #60 https://open.spotify.com/episode/0rfoz59F78jMQMzDXRRqSL
+- Hard Drugs: Can humanity eradicate another disease? https://open.spotify.com/episode/4z8mRUlnPiLpU8kqaOMYyU
+- Modern Wisdom: Ancient Rome, Christianity &amp; Charles Dickens - Tom Holland - #1191 
+- The Daily: Andrew Garfield Feels It All. Including in This Interview. https://www.nytimes.com/the-daily
+- The a16z Show: Martin Casado: Go Find the Frontier | Dialectic https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g
+- The Athletic NBA Daily: Mara has Arrived + Clippers are NOT done making deals | Slam N Jam https://shows.acast.com/the-athletic-nba-daily/episodes/mara-has-arrived-clippers-are-not-done-making-deals-slam-n-j
+- LessWrong (Curated &amp; Popular): "A Friend" by N8 Programs 
+- "The Cognitive Revolution": AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI? https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/
+- The Ringer NBA Show: NBA Panic Meter! Plus, Dame’s Unclear Future. | Real Ones 
+- LessWrong posts by zvi: “State Attorneys General Sue to Halt AI R&amp;D” by Zvi https://www.lesswrong.com/posts/kShfYfjSFR8kup6sZ/state-attorneys-general-sue-to-halt-ai-r-and-d
+- The Big Wos Show: Wolves Culture: How Minnesota Contends Without Anthony Edwards https://omny.fm/shows/big-wos-show/wolves-culture-how-minnesota-contends-without-anthony-edwards
+- The AI Daily Brief: Artificial Intelligence News and Analysis: AI Is Moving Faster Than Science Can Keep Up https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh
+- Yahoo Sports NBA: All-Star Check-in, Aaron Gordon Trade Reaction + Mercury &amp; Sky Offseason Outlook | The Dunker Spot https://yahoo-sports-nba.simplecast.com/episodes/all-star-check-in-aaron-gordon-trade-reaction-mercury-sky-offseason-outlook-the-dunker-spot-F5Xyy2rc</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-19-01/killen-time-2026-12-19.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-19-01/killen-time-2026-12-19.mp3" length="50898753" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 12:57:52 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-19-01/artwork-2026-12-19.jpg"/>
+      <itunes:duration>52:27</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
