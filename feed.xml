@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:58:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:49:39 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-05</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-05-01/killen-time-2026-09-05.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-05-01/killen-time-2026-09-05.mp3" length="73069418" type="audio/mpeg"/>
-      <pubDate>Sat, 05 Sep 2026 11:06:36 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-05-01/artwork-2026-09-05.jpg"/>
-      <itunes:duration>1:14:37</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-06</title>
       <description>Today's Killen Time Update.</description>
@@ -1353,6 +1343,25 @@
       <pubDate>Sat, 19 Dec 2026 12:57:52 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-19-01/artwork-2026-12-19.jpg"/>
       <itunes:duration>52:27</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-20</title>
+      <description>In this episode:
+- LessWrong (Curated &amp; Popular): "A Friend" by N8 Programs https://open.spotify.com/episode/1WmtXVI0P1WJto7DYacX4i
+- Clearer Thinking with Spencer Greenberg: Who's in the moral circle? (with Matti Wilks) https://open.spotify.com/episode/0GkfYuoOCvXCvU4mfdHcsF
+- The Daily: This List Will Make Your Life Better in 2027 https://www.nytimes.com/the-daily
+- Pod Save America: The 2026 Pundies: Whatever Suits Your Vancy https://audioboom.com/posts/8996410
+- LessWrong (Curated &amp; Popular): "Fear and hate impair truth-seeking in AI discourse" by Fiora Starlight 
+- LessWrong (Curated &amp; Popular): "Evil Attractor States in LLMs" by Matthew Korpman 
+- LessWrong (Curated &amp; Popular): "Shrimp, Cows, Hnau: On What We Owe AI" by 1a3orn 
+- LessWrong posts by zvi: “Trying to Avoid RSI and Misalignment” by Zvi https://www.lesswrong.com/posts/hRfBFBkCDAQb64pfH/trying-to-avoid-rsi-and-misalignment
+- The Market Huddle: EARLY, CONTRARIAN, AND RIGHT (Guest: Andrew Beer) https://markethuddle.com/podcast/early-contrarian-and-right-guest-andrew-beer/</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-20-01/killen-time-2026-12-20.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-20-01/killen-time-2026-12-20.mp3" length="32752832" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 12:49:07 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-20-01/artwork-2026-12-20.jpg"/>
+      <itunes:duration>33:24</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
