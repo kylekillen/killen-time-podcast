@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:49:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:02:07 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-06</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-06-01/killen-time-2026-09-06.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-06-01/killen-time-2026-09-06.mp3" length="66774271" type="audio/mpeg"/>
-      <pubDate>Sun, 06 Sep 2026 11:47:30 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-06-01/artwork-2026-09-06.jpg"/>
-      <itunes:duration>1:08:13</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-07</title>
       <description>Today's Killen Time Update.</description>
@@ -1362,6 +1352,32 @@
       <pubDate>Sun, 20 Dec 2026 12:49:07 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-20-01/artwork-2026-12-20.jpg"/>
       <itunes:duration>33:24</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-21</title>
+      <description>In this episode:
+- Odd Lots: Adam Tooze on the 20th Anniversary of Wages of Destruction https://open.spotify.com/episode/4LUm0J0HsvDjT5XENU50Ir
+- The Bill Simmons Podcast: Bryce’s Big Leap, Pittsburgh’s Coach Coma, Detroit’s Grit, Bo Nix’s Inevitability, the Dumbass Bucks, and Guess the Lines With Cousin Sal https://open.spotify.com/episode/46lWmB0lNfNylYtDaz4QE3
+- The Peter Attia Drive: Magnesium: risks of deficiency, how to correct it, supplement options, potential cognitive and sleep benefits, and more (AMA #54 rebroadcast) https://open.spotify.com/episode/55lTjZ0An5vobRmiciKtbM
+- The a16z Show: The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji https://open.spotify.com/episode/6amrehkW6UDBH7KgnVCFtL
+- LessWrong posts by zvi: “Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment” by Zvi https://open.spotify.com/episode/31QSrCLZ1Cp7p6IudoTpkz
+- The AI Daily Brief: Artificial Intelligence News and Analysis: 12 Ways Real People Are Using AI https://open.spotify.com/episode/3RJmCLx7D6tvQSS2PbQKVy
+- The Big Picture: The ‘Dune: Part Three’ Deep Dive 
+- The Watch: ‘Avengers: Doomsday’ Is a Bleak, Astonishing Disgrace of a Movie 
+- The Ringer Fantasy Football Show: Week 15 Recap: Fantasy Playoff Murderers, Sleepy Mike McCarthy, Lions Roar, Panthers Pop, New York Bo Nix, Introducing “Just Cut Em” and a Craig Announcement 
+- Conversations with Coleman: Is This the End of American Cinema? with Wesley Morris 
+- Blocked and Reported: Episode 336: The 2026 Extremely Online Pub Quiz (with Helen Lewis) https://www.blockedandreported.org/p/episode-336-the-2026-extremely-online
+- The Athletic NBA Daily: NBA Penalizes Gary Trent &amp; Bucks for Cap Evasion https://shows.acast.com/the-athletic-nba-daily/episodes/nba-penalizes-gary-trent-bucks-for-cap-evasion
+- The a16z Show: From Xbox to Roblox: The New Rules of Consumer AI https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze
+- The Daily: The Web of Influence Revealed in the Epstein Files https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: Perfect pitch: top stories of the year https://shows.acast.com/theintelligencepodcast/episodes/perfect-pitch-top-stories-of-the-year
+- The Race F1 Podcast: Five years since Abu Dhabi 2021, has F1 stewarding improved? https://shows.acast.com/the-race-f1-podcast/episodes/five-years-since-abu-dhabi-2021-has-f1-stewarding-improved</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-21-01/killen-time-2026-12-21.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-21-01/killen-time-2026-12-21.mp3" length="53955918" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 13:01:33 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-21-01/artwork-2026-12-21.jpg"/>
+      <itunes:duration>55:11</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
