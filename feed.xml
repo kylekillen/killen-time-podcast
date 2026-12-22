@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:58:54 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-07</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-07-01/killen-time-2026-09-07.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-07-01/killen-time-2026-09-07.mp3" length="75862483" type="audio/mpeg"/>
-      <pubDate>Mon, 07 Sep 2026 11:11:46 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-07-01/artwork-2026-09-07.jpg"/>
-      <itunes:duration>1:17:37</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-08</title>
       <description>Today's Killen Time Update.</description>
@@ -1378,6 +1368,34 @@
       <pubDate>Mon, 21 Dec 2026 13:01:33 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-21-01/artwork-2026-12-21.jpg"/>
       <itunes:duration>55:11</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-22</title>
+      <description>In this episode:
+- The Big Wos Show: Bucks Busted For Cap Circumvention | Is Cooper Flagg A Top 5 Player? https://open.spotify.com/episode/2nEydRjnnkIarWlATVPDCx
+- 80,000 Hours Podcast: These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead https://open.spotify.com/episode/5IEbnWpdiw2q0yAxjOPTts
+- The Zach Lowe Show: The Bucks Got Busted! Plus, Cooper Flagg’s Play Is Unreal, and the Spurs vs. The Field Debate is Back. https://open.spotify.com/episode/1ukRh1mn8P3Xx3jyijZ7sC
+- AI Summer: Ethan McKanna on Tesla’s rapid growth in Austin and beyond https://open.spotify.com/episode/4hR4offQkN6QHzIn403DN3
+- Hidden Brain: No Hard Feelings https://open.spotify.com/episode/2hndYr5kZZ9VBZLu6RMILp
+- Plain English with Derek Thompson: What Is the Origin of Life? 
+- The Ringer Fantasy Football Show: Mike McCarthy Said “Phil Howard,” Week 16 Waiver Wire Adds, and Rebranding Eggnog 
+- The Athletic NBA Daily: Toronto Raptors Ponder Life After Kawhi Leonard https://shows.acast.com/the-athletic-nba-daily/episodes/toronto-raptors-ponder-life-after-kawhi-leonard
+- The a16z Show: Gemini Is at the Frontier. Now Comes the Product Race. https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g
+- The Daily: A Beloved College Is Closing. It Won’t Be the Last. https://www.nytimes.com/the-daily
+- Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI https://shows.acast.com/arbiters-of-truth/episodes/tenn-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai
+- The Ezra Klein Show: A Philosophy of Attention That Is Changing How I Live https://www.nytimes.com/2026/12/15/opinion/ezra-klein-podcast-meghan-ogieblyn.html
+- The Intelligence from The Economist: Leaf support: books to give us hope https://shows.acast.com/theintelligencepodcast/episodes/leaf-support-books-to-give-us-hope
+- Blocked and Reported: Premium: Darializa Avila Chevalier Is a Zionist Tool Now https://www.blockedandreported.org/p/premium-darializa-avila-chevalier
+- The Town with Matthew Belloni: ‘Avengers’ Breaks Records But Raises Questions. Plus, the 2026 Exec Survey. 
+- LessWrong posts by zvi: “Write Wedding” by Zvi https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding
+- The AI Daily Brief: Artificial Intelligence News and Analysis: Why Anthropic Won't Let You Use Its Most Powerful Claude https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9
+- Hidden Brain: No Hard Feelings https://hiddenbrain.org/</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-22-01/killen-time-2026-12-22.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-22-01/killen-time-2026-12-22.mp3" length="48709211" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 12:58:11 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-22-01/artwork-2026-12-22.jpg"/>
+      <itunes:duration>49:55</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
