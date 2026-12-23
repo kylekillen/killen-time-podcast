@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:58:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:31:41 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-08</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-08-01/killen-time-2026-09-08.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-08-01/killen-time-2026-09-08.mp3" length="42994503" type="audio/mpeg"/>
-      <pubDate>Tue, 08 Sep 2026 14:14:33 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-08-01/artwork-2026-09-08.jpg"/>
-      <itunes:duration>43:19</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-09</title>
       <description>Today's Killen Time Update.</description>
@@ -1396,6 +1386,35 @@
       <pubDate>Tue, 22 Dec 2026 12:58:11 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-22-01/artwork-2026-12-22.jpg"/>
       <itunes:duration>49:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-23</title>
+      <description>In this episode:
+- LessWrong (Curated &amp; Popular): "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding" by Axel Højmark, Jannes Elstner https://open.spotify.com/episode/0uOLM2rAwNz93fCxGVuVJa
+- LessWrong posts by zvi: “Claude Opus 5.6 and Sonnet 5.6: The System Card” by Zvi https://open.spotify.com/episode/5bGYVe3A7Miq4CI0uzT6w9
+- Dwarkesh Podcast: Sergey Levine – Will we unlock general-purpose robotics in 2027? https://open.spotify.com/episode/0FHx82qoAncuHBkT7kydDH
+- "The Cognitive Revolution": From Cage to Kradle: Multi-Agent Real-Time Evals &amp; Raising Independent AIs w/ Kemal El Moujahid https://open.spotify.com/episode/2VCUVTMI0vnnh3qNSN01J7
+- The Big Picture: The ‘Avengers: Doomsday’ Fiasco and the MCU WTF Mailbag 
+- The Town with Matthew Belloni: The Year in Streaming: Biggest Hits, Sneaky Flops, and the Top Streamer of 2026 
+- Conversations with Tyler: Conversations with Tyler 2026 Retrospective https://cowenconvos.libsyn.com/conversations-with-tyler-2026-retrospective
+- Machine Gods: Our 2027 tech predictions + Santa Claude is Coming to Town https://www.npr.org/2026/12/23/nx-s1-6079963/our-2027-tech-predictions-and-how-wrong-we-were-in-2026
+- The Athletic NBA Daily: Sonics Fans Have Waited For This Moment https://shows.acast.com/the-athletic-nba-daily/episodes/the-nba-is-returning-to-seattle
+- The a16z Show: REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022) https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea
+- The Daily: Idealism, Capitalism and the Law Firm That Cut a Deal With Trump https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: Curtain call: our obituaries of 2026 https://shows.acast.com/theintelligencepodcast/episodes/curtain-call-our-obituaries-of-2026
+- The Race F1 Podcast: Bring Back V10s revisits the dramatic 1997 F1 season finale! https://shows.acast.com/the-race-f1-podcast/episodes/bring-back-v10s-revisits-the-dramatic-1997-f1-season-finale
+- The Bill Simmons Podcast: The Pats!!! Plus: An NBA Power Poll (First Trimester Edition) With Kirk Goldsberry. 
+- LessWrong (Curated &amp; Popular): "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-Early Nov]" by ryan_greenblatt, Ajeya Cotra, Lev McKinney, Josh Engels, Hjalmar_Wijk 
+- The AI Daily Brief: Artificial Intelligence News and Analysis: Claude Opus 5.6: Everything You Need to Know https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp
+- Richard Hanania's Newsletter: Even a Bad Immigration System Is Still Good https://www.richardhanania.com/p/even-a-bad-immigration-system-is
+- Ramez Naam: Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks
+- Astral Codex Ten: The Terrible Two https://www.astralcodexten.com/p/the-terrible-two</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-23-01/killen-time-2026-12-23.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-23-01/killen-time-2026-12-23.mp3" length="48550317" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 13:30:59 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-23-01/artwork-2026-12-23.jpg"/>
+      <itunes:duration>49:48</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
