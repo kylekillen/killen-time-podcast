@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:31:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:03:47 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-09</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-09-01/killen-time-2026-09-09.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-09-01/killen-time-2026-09-09.mp3" length="41771814" type="audio/mpeg"/>
-      <pubDate>Wed, 09 Sep 2026 10:13:40 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-09-01/artwork-2026-09-09.jpg"/>
-      <itunes:duration>42:03</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-10</title>
       <description>Today's Killen Time Update.</description>
@@ -1415,6 +1405,39 @@
       <pubDate>Wed, 23 Dec 2026 13:30:59 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-23-01/artwork-2026-12-23.jpg"/>
       <itunes:duration>49:48</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-24</title>
+      <description>In this episode:
+- The Bill Simmons Podcast: RIP Clint Eastwood, Plus a Holiday Mega-Mailbag and Week 16 NFL Picks With Joe House https://open.spotify.com/episode/07eIVqYr7ZExVDp9o79OjJ
+- The Zach Lowe Show: Previewing the Christmas Day Slate! Plus, Can the Knicks Get Back on Track? https://open.spotify.com/episode/5wRok1u1QnRx1zegqCqTiF
+- Stranded Technologies Podcast: Ep. 123: Jamie Justice on the Hidden Cost of Proving a Treatment Works https://open.spotify.com/episode/4ilSjXIVMixOUyK0NfMkDS
+- The Ringer Fantasy Football Show: DeVito Outduels Mahomes, Power Ranking the Fantasy Pops and Flops of 2026, Stupid Court, Miss Piggy Personhood Revisited, and Christmas Songs We Irrationally Hate https://open.spotify.com/episode/5ex5vuuxwwl7zcARrqVUzM
+- The Kevin O'Connor Show: A Kevin O’Christmas Carol: 30 NBA teams, 3 ghosts &amp; 1 naughty list https://open.spotify.com/episode/2mldAfT8ReikwMt6KTVNrJ
+- 80,000 Hours Podcast: 4 states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez https://open.spotify.com/episode/0Za9BcPH92zldDk87kZ0gJ
+- The Every Podcast: How Sahil Lavingia Built an IRS App With Claude https://open.spotify.com/episode/0N8Nqrr8Kh4S6X7oymzp5z
+- How I Write: Tracy K. Smith: How to See The World Like a Poet | How I Write https://open.spotify.com/episode/5sAv0jWIJ4qunApUo2jahL
+- LessWrong (Curated &amp; Popular): "My personal takes on METR’s alignment assessment of Anthropic models" by Buck https://open.spotify.com/episode/51Y81hwfFvbESLxtqeY7rm
+- The Athletic NBA Daily: NBA Christmas Day Predictions + Keys to Victory https://shows.acast.com/the-athletic-nba-daily/episodes/nba-christmas-day-predictions-keys-to-victory
+- The a16z Show: REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019] https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66
+- The Daily: A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It? https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: Quizmas cheer: our annual showdown returns https://shows.acast.com/theintelligencepodcast/episodes/quizmas-cheer-our-annual-showdown-returns
+- Odd Lots: How Pablo Torre Transformed Sports Media https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media
+- The Race F1 Podcast: Christmas Film Club: Rubbin' is racin'? We re-watch 1990's Days of Thunder! https://shows.acast.com/the-race-f1-podcast/episodes/christmas-film-club-rubbin-is-racin-we-re-watch-1990s-days-o
+- LessWrong (Curated &amp; Popular): "Dec 20-23, 2026: Business as usual" by Jacob Pfau, David Africa 
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The Coming Two-Tier AI Economy https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8
+- LessWrong posts by zvi: “How Not To Torture Minds” by Zvi https://www.lesswrong.com/posts/MfXxjgWbFrHskuFTf/how-not-to-torture-minds
+- The Big Wos Show: Kevin Durant vs. Nike: Who's Right? https://omny.fm/shows/big-wos-show/kevin-durant-vs-nike-whos-right
+- Astral Codex Ten: The Hard Problem Of Consciousness Doesn’t Correlate With Anything https://www.astralcodexten.com/p/the-hard-problem-of-consciousness
+- Silver Bulletin: The 18 regions of the United States https://www.natesilver.net/p/the-18-regions-of-the-united-states
+- The Substack Post: Is the mall still where Americans go to dream?  https://post.substack.com/p/is-the-mall-still-where-americans
+- Bet On It: Why Twin Studies Are Gold: A Reply to Lyman Stone https://www.betonit.ai/p/why-twin-studies-are-gold-a-reply</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-24-01/killen-time-2026-12-24.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-24-01/killen-time-2026-12-24.mp3" length="52860819" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 13:03:15 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-24-01/artwork-2026-12-24.jpg"/>
+      <itunes:duration>54:30</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
