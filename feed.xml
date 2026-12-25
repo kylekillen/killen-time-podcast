@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:41:19 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-10</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-10-01/killen-time-2026-09-10.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-10-01/killen-time-2026-09-10.mp3" length="46085361" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Sep 2026 10:19:40 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-10-01/artwork-2026-09-10.jpg"/>
-      <itunes:duration>46:30</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-11</title>
       <description>Today's Killen Time Update.</description>
@@ -1438,6 +1428,28 @@
       <pubDate>Thu, 24 Dec 2026 13:03:15 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-24-01/artwork-2026-12-24.jpg"/>
       <itunes:duration>54:30</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-25</title>
+      <description>In this episode:
+- The Big Picture: ‘Werwulf’ and the 2027 Horror Movie Hype Meter 
+- Freakonomics Radio: How Handel Got His Mojo Back (Update) https://freakonomics.com
+- The a16z Show: REPLAY: Inside Apple Software Design [2019] https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM
+- Odd Lots: Danny Meyer on What It Takes to Scale a Restaurant https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant
+- The Race F1 Podcast: Christmas Film Club: Driven - the worst racing film ever made? https://shows.acast.com/the-race-f1-podcast/episodes/christmas-film-club-driven-the-worst-racing-film-ever-made
+- "The Cognitive Revolution": AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI &amp; Rep. Liccardo Wants Pacing Ideas https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/
+- The AI Daily Brief: Artificial Intelligence News and Analysis: 6 Things to Build With AI Before 2027 https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m
+- LessWrong posts by zvi: “AI #200: Inside the OODA Loop” by Zvi https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop
+- Don't Worry About the Vase: METR at Anthropic: The Control Report  https://thezvi.substack.com/p/metr-at-anthropic-the-control-report
+- Astral Codex Ten: What Child Is This https://www.astralcodexten.com/p/what-child-is-this
+- Overcoming Bias: Get Out of Your Culture’s Head https://www.overcomingbias.com/p/get-out-of-your-cultures-head
+- Slow Boring: I’m giving what I can and you should too https://www.slowboring.com/p/im-giving-what-i-can-and-you-should</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-25-01/killen-time-2026-12-25.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-25-01/killen-time-2026-12-25.mp3" length="39220965" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 13:40:29 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-25-01/artwork-2026-12-25.jpg"/>
+      <itunes:duration>40:05</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
