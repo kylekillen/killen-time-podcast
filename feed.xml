@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:41:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:47:39 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-11</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-11-01/killen-time-2026-09-11.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-11-01/killen-time-2026-09-11.mp3" length="54079954" type="audio/mpeg"/>
-      <pubDate>Fri, 11 Sep 2026 10:38:15 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-11-01/artwork-2026-09-11.jpg"/>
-      <itunes:duration>54:49</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-12</title>
       <description>Today's Killen Time Update.</description>
@@ -1450,6 +1440,25 @@
       <pubDate>Fri, 25 Dec 2026 13:40:29 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-25-01/artwork-2026-12-25.jpg"/>
       <itunes:duration>40:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-26</title>
+      <description>In this episode:
+- The Athletic NBA Daily: Which NBA Team can turn around their season? + Cedric Coward is a STAR | Slam N Jam LIVE https://shows.acast.com/the-athletic-nba-daily/episodes/which-nba-team-can-turn-around-their-season-cedric-coward-is
+- The Daily: Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run] https://www.nytimes.com/the-daily
+- LessWrong (Curated &amp; Popular): "The spirit of winter 2022" by Ihor Kendiukhov 
+- LessWrong (Curated &amp; Popular): "EIM-1 could be a superpersuader, and I’m not sure how to feel about it" by Caleb Biddulph 
+- The Race F1 Podcast: Christmas Film Club: Ford v Ferrari (or Le Mans '66 to some!) https://shows.acast.com/the-race-f1-podcast/episodes/christmas-film-club-ford-v-ferrari-or-le-mans-66-to-some
+- Hard Fork: A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air] https://www.nytimes.com/column/hard-fork
+- LessWrong (Curated &amp; Popular): "Everyone’s Asking for AI Guardrails. Most AI Guardrails Won’t Save Us." by Aaron_Scher, peterbarnett 
+- The Big Wos Show: Best Of The Big Wos Show https://omny.fm/shows/big-wos-show/best-of-the-big-wos-show
+- Noahpinion: Export controls can help prevent war in Asia https://www.noahpinion.blog/p/export-controls-can-help-prevent</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-26-01/killen-time-2026-12-26.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-26-01/killen-time-2026-12-26.mp3" length="23962869" type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 12:47:08 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-26-01/artwork-2026-12-26.jpg"/>
+      <itunes:duration>23:49</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
