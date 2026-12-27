@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:47:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:43:56 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-12</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-12-01/killen-time-2026-09-12.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-12-01/killen-time-2026-09-12.mp3" length="72769804" type="audio/mpeg"/>
-      <pubDate>Sat, 12 Sep 2026 10:56:53 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-12-01/artwork-2026-09-12.jpg"/>
-      <itunes:duration>1:14:19</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-13</title>
       <description>Today's Killen Time Update.</description>
@@ -1459,6 +1449,21 @@
       <pubDate>Sat, 26 Dec 2026 12:47:08 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-26-01/artwork-2026-12-26.jpg"/>
       <itunes:duration>23:49</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-27</title>
+      <description>In this episode:
+- The Big Wos Show: Best Of The Big Wos Show https://open.spotify.com/episode/7w0Cc8CwAXkpCoYk2R2B2L
+- Blocked and Reported: Premium: Roxane Gay and the Prisoner of Pangram https://www.blockedandreported.org/p/premium-roxane-gay-and-the-prisoner
+- The Daily: Play This Episode https://www.nytimes.com/the-daily
+- The Race F1 Podcast: Bring Back V10s ranks the Top 10 Drivers Of The 1997 Season https://shows.acast.com/the-race-f1-podcast/episodes/bring-back-v10s-ranks-the-top-10-drivers-of-the-1997-season
+- LessWrong posts by zvi: “METR at Anthropic: The Misalignment Report” by Zvi https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-27-01/killen-time-2026-12-27.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-27-01/killen-time-2026-12-27.mp3" length="16869011" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 12:43:26 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-27-01/artwork-2026-12-27.jpg"/>
+      <itunes:duration>16:52</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
