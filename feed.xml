@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:43:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:02:58 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-13</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-13-01/killen-time-2026-09-13.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-13-01/killen-time-2026-09-13.mp3" length="51313075" type="audio/mpeg"/>
-      <pubDate>Sun, 13 Sep 2026 10:37:39 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-13-01/artwork-2026-09-13.jpg"/>
-      <itunes:duration>51:53</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-14</title>
       <description>Today's Killen Time Update.</description>
@@ -1464,6 +1454,35 @@
       <pubDate>Sun, 27 Dec 2026 12:43:26 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-27-01/artwork-2026-12-27.jpg"/>
       <itunes:duration>16:52</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-28</title>
+      <description>In this episode:
+- The Daily: Play This Episode https://open.spotify.com/episode/2jQtKy8bj2Ekn1Us5EJvPa
+- The Town with Matthew Belloni: The Townies: Hollywood’s Best and Worst of 2026 https://open.spotify.com/episode/0nxDL6KGP3m5QWaKhDLT9K
+- Odd Lots: Why We're Still Learning From Perry Mehrling (1959-2026) https://open.spotify.com/episode/4ppu8rrisZyCLbgTv8rkvp
+- The Bill Simmons Podcast: 2026’s QB Poop-ocalypse, Purdy Vs. Josh, Pittsburgh Vs. Klondike Mike, Minnesota Vs. Suffering, and Guess the Lines With Cousin Sal https://open.spotify.com/episode/6u0pFftJaKcDq6IUUiUaXW
+- The AI Daily Brief: Artificial Intelligence News and Analysis: The 10 Most Important AI Stories of 2026 https://open.spotify.com/episode/5lcPtddKqNPmvAUDJMcqHi
+- The Watch: End-of-Year Mailbag! 
+- The Ringer Fantasy Football Show: Week 16 Recap: Playoff Heroes and Murderers, Pat Bryant-Gate, Brock Gets Rocked, Dolphins Win Toilet Bowl, Steelers Sink Lower, Aaron Glenn Wins Our Hearts, and J.J. Watt’s Guilty Pleasure 
+- Blocked and Reported: Premium: Jessica Taylor’s Tattle Battle (Part 3) https://www.blockedandreported.org/p/premium-jessica-taylors-tattle-battle-4fa
+- The Daily: The 30 Greatest Living American Songwriters (Encore) https://www.nytimes.com/the-daily
+- The Intelligence from The Economist: Cuban ordeals: Trump launches strike https://shows.acast.com/theintelligencepodcast/episodes/cuban-ordeals-trump-launches-strike
+- Blocked and Reported: Premium: Jessica Taylor’s Tattle Battle (Part 2) https://www.blockedandreported.org/p/premium-jessica-taylors-tattle-battle
+- The Athletic NBA Daily: Knicks Finally Extend Karl-Anthony Towns + NBA Power Rankings https://shows.acast.com/the-athletic-nba-daily/episodes/knicks-finally-extend-karl-anthony-towns-nba-power-rankings
+- The a16z Show: REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016] https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU
+- LessWrong (Curated &amp; Popular): "A task AGI RSI plan" by Kaarel 
+- The Race F1 Podcast: Should McLaren build its own engine like Red Bull? https://shows.acast.com/the-race-f1-podcast/episodes/should-mclaren-build-its-own-engine-like-red-bull
+- LessWrong posts by zvi: “Ode to a Wedding” by Zvi https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding
+- Don't Worry About the Vase: Claude Opus 5.6 Is Capable But Troubled https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled
+- Richard Hanania's Newsletter: 2026, in Thinking and Books https://www.richardhanania.com/p/2026-in-thinking-and-books
+- Aporia: Evolution and Effort https://www.aporiamagazine.com/p/evolution-and-effort</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-28-01/killen-time-2026-12-28.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-28-01/killen-time-2026-12-28.mp3" length="52440070" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 13:02:24 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-28-01/artwork-2026-12-28.jpg"/>
+      <itunes:duration>53:31</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
