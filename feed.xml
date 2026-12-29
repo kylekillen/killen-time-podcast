@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:02:51 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-14</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-14-01/killen-time-2026-09-14.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-14-01/killen-time-2026-09-14.mp3" length="46497835" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Sep 2026 10:37:15 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-14-01/artwork-2026-09-14.jpg"/>
-      <itunes:duration>46:59</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-15</title>
       <description>Today's Killen Time Update.</description>
@@ -1483,6 +1473,40 @@
       <pubDate>Mon, 28 Dec 2026 13:02:24 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-28-01/artwork-2026-12-28.jpg"/>
       <itunes:duration>53:31</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-29</title>
+      <description>In this episode:
+- The Watch: End-of-Year Mailbag! https://open.spotify.com/episode/36XuGCvA2LxZOxfWr9qMGD
+- Scaling Laws: Rebecca Bauer-Kahan, California Assemblymember, on the AI Legislative Docket https://open.spotify.com/episode/4KyoNIt3icpmAa8OCuOG70
+- The Town with Matthew Belloni: The Townies, Part 2: The Winners (and Losers) of the Year in Hollywood https://open.spotify.com/episode/1WYSZugCeoetigNaSDm0Bv
+- The Rewatchables: ‘Weekend at Bernie’s’ With Bill Simmons and Kyle Brandt https://open.spotify.com/episode/5nPo4PCCc9NDYqNpwmip1V
+- The Ringer Fantasy Football Show: Week 17 Waivers and Trivia Showdown Championship https://open.spotify.com/episode/2f616rO5bezBVebghhcOr0
+- Moonshots with Peter Diamandis: Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324 https://open.spotify.com/episode/0gB696g5RxUVY8D61EvKJ8
+- Hidden Brain: You 2.0: Beyond Grit https://open.spotify.com/episode/061chkqkDYTROUjWST13b9
+- Plain English with Derek Thompson: Why Can’t We Define Consciousness? 
+- The Big Picture: The Top 10 Underseen and Underrated Movies of 2026. Plus: Brad Bird on ‘Ray Gunn’! 
+- "The Cognitive Revolution": Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/
+- Honestly with Bari Weiss: What to Expect in 2027 with Ross Douthat, Nellie Bowles, Tyler Cowen, John McWhorter and More! 
+- LessWrong (Curated &amp; Popular): "What the hell is going on at the other labs?" by David Africa 
+- The Intelligence from The Economist: Ironing man: rise of the home robots https://shows.acast.com/theintelligencepodcast/episodes/ironing-man-rise-of-the-home-robots
+- The Athletic NBA Daily: Ranking the Top NBA Draft Classes of All Time https://shows.acast.com/the-athletic-nba-daily/episodes/ranking-the-top-nba-draft-classes-of-all-time
+- The a16z Show: REPLAY: Designing a Culture of Reinvention [2020] https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv
+- The Daily: The U.S. Attack on Cuba https://www.nytimes.com/the-daily
+- The Ezra Klein Show: Best Of: The More You Study Consciousness, the Weirder It Gets https://www.nytimes.com/2026/03/31/opinion/eza-klein-podcast-michael-pollan.html
+- Hidden Brain: You 2.0: Beyond Grit https://hiddenbrain.org/
+- Cremieux Recueil: The Dark Ages Were Real https://www.cremieux.xyz/p/the-dark-ages-were-real
+- Overcoming Bias: Why Aren’t They Terrified? https://www.overcomingbias.com/p/why-arent-they-terrified
+- Noahpinion: “Medicare for All” is still just a slogan, not a plan https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a
+- Silver Bulletin: It’s going to be a long two years https://www.natesilver.net/p/its-going-to-be-a-long-two-years
+- Slow Boring: 17 thoughts on Trump’s war with Cuba https://www.slowboring.com/p/17-thoughts-on-trumps-war-with-cuba
+- PastPresentFuture: Beware the Rationalizations of War https://dgardner.substack.com/p/beware-the-rationalizations-of-war</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-29-01/killen-time-2026-12-29.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-29-01/killen-time-2026-12-29.mp3" length="63511166" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 13:02:14 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-29-01/artwork-2026-12-29.jpg"/>
+      <itunes:duration>1:05:27</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
