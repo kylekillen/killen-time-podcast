@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:02:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:47:45 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-15</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-15-01/killen-time-2026-09-15.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-15-01/killen-time-2026-09-15.mp3" length="50177897" type="audio/mpeg"/>
-      <pubDate>Tue, 15 Sep 2026 10:32:37 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-15-01/artwork-2026-09-15.jpg"/>
-      <itunes:duration>50:34</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-17</title>
       <description>Today's Killen Time Update.</description>
@@ -1507,6 +1497,30 @@
       <pubDate>Tue, 29 Dec 2026 13:02:14 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-29-01/artwork-2026-12-29.jpg"/>
       <itunes:duration>1:05:27</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-30</title>
+      <description>In this episode:
+- The Intelligence from The Economist: Island’s in the scheme: what next in Cuba? https://open.spotify.com/episode/1DO259GYYHV3hVPJcGqLcH
+- The Daily: Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore) https://open.spotify.com/episode/15DLrV2vk29A9UTX8c4pJr
+- The a16z Show: REPLAY: Straight Outta Compton, The Interview [2015] https://open.spotify.com/episode/1p2wNJ3KHlNpHHpF1NOXmy
+- The Athletic NBA Daily: An Homage to Basketball in 2026 https://open.spotify.com/episode/6klq2yh7QApw3jENHm9DY3
+- The Ringer Fantasy Football Show: Could Lamar Leave Baltimore? Power Ranking the Craziest Offseason Possibilities. Plus, Giants Lose J.J. McCarthy, Warriors Get Anthony Davis, and Craig Gets Wife Advice. https://open.spotify.com/episode/3keY7o7y1cKRgTt95ObXAD
+- The Race F1 Podcast: Guenther Steiner on his new life in MotoGP - and growing the sport without copying F1 https://open.spotify.com/episode/2n5bH0X1UNJ4Lgq0n6ULzH
+- Freakonomics Radio: “We’ve Got to Figure Out How to Live Together” https://open.spotify.com/episode/5relXkPYK6ZSa1GO6ZQHxW
+- The Athletic NBA Daily: Sam Amick Breaks Down the Draymond Green &amp; Anthony Davis Trade https://open.spotify.com/episode/4KsYh0zFkIybkV5s8lwHQS
+- LessWrong posts by zvi: “Monthly Roundup #49: December 2026” by Zvi https://open.spotify.com/episode/4cYjHI50Rf9770LFNdykpI
+- The Daily: The U.S. Attack on Cuba https://open.spotify.com/episode/3epbCzvHXR9ME4Qm4R3TzE
+- Machine Gods: The 26 most iconic tech moments of 2026 https://www.npr.org/2026/12/30/nx-s1-6085605/the-26-most-iconic-tech-moments-of-2026
+- Inflection Point: Bonus: Dark matter, gene therapy, and more history-making discoveries of 2026 https://2bae03d6-10be-4951-8b34-762d19021c7e.libsyn.com/bonus-dark-matter-gene-therapy-and-the-history-making-discoveries-of-2026
+- Cremieux Recueil: You Have to Run a Trial https://www.cremieux.xyz/p/you-have-to-run-a-trial
+- Overcoming Bias: How Common Quiet Expansionists? https://www.overcomingbias.com/p/how-common-quiet-expansionists</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-30-01/killen-time-2026-12-30.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-30-01/killen-time-2026-12-30.mp3" length="35067658" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 12:47:06 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-30-01/artwork-2026-12-30.jpg"/>
+      <itunes:duration>35:22</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
