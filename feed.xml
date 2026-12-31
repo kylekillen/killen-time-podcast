@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:47:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:01:11 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-17</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-17-01/killen-time-2026-09-17.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-17-01/killen-time-2026-09-17.mp3" length="50585786" type="audio/mpeg"/>
-      <pubDate>Thu, 17 Sep 2026 10:29:42 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-17-01/artwork-2026-09-17.jpg"/>
-      <itunes:duration>51:17</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-18</title>
       <description>Today's Killen Time Update.</description>
@@ -1521,6 +1511,39 @@
       <pubDate>Wed, 30 Dec 2026 12:47:06 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-30-01/artwork-2026-12-30.jpg"/>
       <itunes:duration>35:22</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2026-12-31</title>
+      <description>In this episode:
+- The AI Daily Brief: Artificial Intelligence News and Analysis: A 2027 AI Strategy Playbook for Your Team https://open.spotify.com/episode/5MQa4mgmx5H6WJHuwv6nmk
+- The Kevin O'Connor Show: The AD-Steph gamble, a Draymond farewell &amp; 27 NBA questions for 2027 https://open.spotify.com/episode/2eukOPhzKh9w8mKPOpAaRw
+- How I Write: Ron Johnson &amp; Zander Nethercutt: The Most Honest Story of How a Book Gets Written | How I Write https://open.spotify.com/episode/0G7jnL3KNW9mjvQ38ix8mj
+- The Every Podcast: The AI Predictions We Got Right in 2026 https://open.spotify.com/episode/0zlIam2AHYFkYEhcBm9mhu
+- The Big Picture: The 2023 Movie Draft 
+- Honestly with Bari Weiss: Niall Ferguson. Live! 
+- The Daily: How a 1,000-Year-Old Tapestry Took London by Storm (Encore) https://www.nytimes.com/the-daily
+- The a16z Show: REPLAY: Making Culture, Making Influence: Dapper Dan [2019] https://a16z.simplecast.com/episodes/replay-making-culture-making-influence-dapper-dan-2019-PdLaX77N
+- The Intelligence from The Economist: State of repair: our country of the year https://shows.acast.com/theintelligencepodcast/episodes/state-of-repair-our-country-of-the-year
+- Odd Lots: What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career https://omny.fm/shows/odd-lots/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career
+- The Bill Simmons Podcast: The Steph/AD Show, Fake NBA Trades, NFL Scuttlebutt, and Holiday Half-Baked Ideas With J. Kyle Mann, Tom Pelissero, and Kevin Wildes 
+- LessWrong (Curated &amp; Popular): "Could Chinese IP theft destroy the US AI lead?" by Buck, robbiethompson, james.lucassen 
+- LessWrong (Curated &amp; Popular): "Free Speech, Dead Dogma" by jenn 
+- Clearer Thinking with Spencer Greenberg: What is ego depletion? (with Michael Inzlicht) https://podcast.clearerthinking.org/episode/333/michael-inzlicht-what-is-ego-depletion
+- Noahpinion: Let people write with AI https://www.noahpinion.blog/p/let-people-write-with-ai
+- Astral Codex Ten: Vox Populi 68% Vox Dei https://www.astralcodexten.com/p/vox-populi-68-vox-dei
+- Silver Bulletin: Nobody asked for this AI future https://www.natesilver.net/p/nobody-asked-for-this-ai-future
+- Bet On It: It Takes a Misanthrope to Dislike a Mormon https://www.betonit.ai/p/it-takes-a-misanthrope-to-dislike
+- The Substack Post: The quintessential party girl’s advice for New Year’s Eve and beyond https://post.substack.com/p/the-quintessential-party-girls-advice
+- Don't Worry About the Vase: Anthropic and Alignment https://thezvi.substack.com/p/anthropic-and-alignment
+- Aporia: How high was IQ at Dunbar High? https://www.aporiamagazine.com/p/how-high-was-iq-at-dunbar-high
+- Metaculus: The Odds This Week: Chips, Finland, Hezbollah, and Ebola https://metaculus.substack.com/p/odds-this-week-chips-finland-hezbollah-ebola
+- The Update: Pressures to race https://www.update.news/p/pressures-to-race</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-31-01/killen-time-2026-12-31.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-31-01/killen-time-2026-12-31.mp3" length="53393417" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 13:00:30 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-31-01/artwork-2026-12-31.jpg"/>
+      <itunes:duration>55:03</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
