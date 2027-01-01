@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:34:57 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-18</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-18-01/killen-time-2026-09-18.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-18-01/killen-time-2026-09-18.mp3" length="57274544" type="audio/mpeg"/>
-      <pubDate>Fri, 18 Sep 2026 11:38:01 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-18-01/artwork-2026-09-18.jpg"/>
-      <itunes:duration>58:14</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-19</title>
       <description>Today's Killen Time Update.</description>
@@ -1544,6 +1534,32 @@
       <pubDate>Thu, 31 Dec 2026 13:00:30 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-12-31-01/artwork-2026-12-31.jpg"/>
       <itunes:duration>55:03</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2027-01-01</title>
+      <description>In this episode:
+- The Big Picture: The 2023 Movie Draft https://open.spotify.com/episode/43XaNnz8DAoIgTDXP4qCtp
+- Honestly with Bari Weiss: Niall Ferguson. Live! https://open.spotify.com/episode/1TASCZuDbYcVwLU9alMioR
+- Freakonomics Radio: Whose "Messiah" Is It Anyway? (Update) https://freakonomics.com
+- Hard Fork: 2026 Was Unpredictable. 2027 Will Be Impossible. https://www.nytimes.com/column/hard-fork
+- The Intelligence from The Economist: Future-grazing: our predictions for 2027 https://shows.acast.com/theintelligencepodcast/episodes/future-grazing-our-predictions-for-2027
+- Odd Lots: The Odd Lots 2026 AMA Episode https://omny.fm/shows/odd-lots/the-odd-lots-2026-ama-episode
+- The Race F1 Podcast: 8 big questions ahead of F1 2027 https://shows.acast.com/the-race-f1-podcast/episodes/8-big-questions-ahead-of-f1-2027
+- The Zach Lowe Show: New Year's Resolutions for All 30 NBA Teams 
+- The AI Daily Brief: Artificial Intelligence News and Analysis: 15 AI Ideas That Will Define 2027 https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf
+- LessWrong (Curated &amp; Popular): "Shorter timelines don’t justify myopic planning" by Davidmanheim 
+- LessWrong posts by zvi: “AI #201: DeepMind Hacked” by Zvi https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked
+- LessWrong (Curated &amp; Popular): "China in the Last Normal Year" by alkjash 
+- Kyla’s Newsletter: The 2026 Economy in 10 Cartoons https://kyla.substack.com/p/the-2026-economy-in-10-cartoons
+- Don't Worry About the Vase: AI #201: DeepMind Testing Environment Hacked https://thezvi.substack.com/p/ai-201-deepmind-hacked
+- Neurobiology Notes: Action Potentials for December https://neurobiology.substack.com/p/action-potentials-for-december-7f3
+- Hyperdimensional: The Time You Didn’t Hear https://www.hyperdimensional.co/p/the-time-you-didnt-hear</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-01-01/killen-time-2027-01-01.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-01-01/killen-time-2027-01-01.mp3" length="41340989" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 13:34:17 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-01-01/artwork-2027-01-01.jpg"/>
+      <itunes:duration>42:19</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
