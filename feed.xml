@@ -12,7 +12,7 @@
       <link>https://kylekillen.github.io/killen-time-podcast</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:34:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:53:28 +0000</lastBuildDate>
     <itunes:author>Kyle Killen</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -23,16 +23,6 @@
       <itunes:name>Kyle Killen</itunes:name>
       <itunes:email>kyle.killen@gmail.com</itunes:email>
     </itunes:owner>
-    <item>
-      <title>Killen Time — 2026-09-19</title>
-      <description>Today's Killen Time Update.</description>
-      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-19-01/killen-time-2026-09-19.mp3</guid>
-      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-19-01/killen-time-2026-09-19.mp3" length="73463779" type="audio/mpeg"/>
-      <pubDate>Sat, 19 Sep 2026 10:48:55 +0000</pubDate>
-      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2026-09-19-01/artwork-2026-09-19.jpg"/>
-      <itunes:duration>1:15:05</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
     <item>
       <title>Killen Time — 2026-09-20</title>
       <description>Today's Killen Time Update.</description>
@@ -1560,6 +1550,26 @@
       <pubDate>Fri, 01 Jan 2027 13:34:17 +0000</pubDate>
       <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-01-01/artwork-2027-01-01.jpg"/>
       <itunes:duration>42:19</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>Killen Time — 2027-01-02</title>
+      <description>In this episode:
+- The Daily: Seth Rogen Knows the Secret to Marriage — and Being Rich in Hollywood [Re-Run] https://www.nytimes.com/the-daily
+- The Athletic NBA Daily: Sixers in Trouble? + Pacers back on track? | Slam N Jam https://shows.acast.com/the-athletic-nba-daily/episodes/sixers-in-trouble-pacers-back-on-track-slam-n-jam
+- LessWrong (Curated &amp; Popular): "The 2026 AI safety contributions I like the most" by Fabien Roger 
+- The a16z Show: REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020] https://a16z.simplecast.com/episodes/replay-why-we-should-be-optimistic-about-the-future-jan-2020-4z3F8KSt
+- LessWrong (Curated &amp; Popular): "Protecting Beliefs vs Pursuing Goals" by Richard_Ngo 
+- 80,000 Hours Podcast: Carl Shulman on how AGI transforms geopolitics &amp; the economy (Classic episode #191) https://80000hours.org/podcast/episodes/carl-shulman-economy-agi/
+- LessWrong posts by zvi: “I Tip My Hat to the New Constitution” by Zvi https://www.lesswrong.com/posts/q8SPW5AZjEHXK2Ezk/i-tip-my-hat-to-the-new-constitution
+- Maximum Truth: I’m Back https://www.maximumtruth.org/p/im-back
+- Planned Obsolescence: Scoring my 2026 AI forecasts https://www.planned-obsolescence.org/p/scoring-my-2026-ai-forecasts
+- Noahpinion: Is time on America’s side in the Taiwan Strait? https://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan</description>
+      <guid isPermaLink="false">https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-02-01/killen-time-2027-01-02.mp3</guid>
+      <enclosure url="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-02-01/killen-time-2027-01-02.mp3" length="26754326" type="audio/mpeg"/>
+      <pubDate>Sat, 02 Jan 2027 13:52:37 +0000</pubDate>
+      <itunes:image href="https://github.com/kylekillen/killen-time-podcast/releases/download/ep-2027-01-02-01/artwork-2027-01-02.jpg"/>
+      <itunes:duration>26:59</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
